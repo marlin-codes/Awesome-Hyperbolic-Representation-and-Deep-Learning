@@ -79,8 +79,9 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 
 ## [Latest Update](#content)
+- November 30, 2026: add LoG 2026 paper 🔥
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata 🔥
-- November 8, 2026: add NeurIPS 2026 papers 🔥
+- November 8, 2026: add NeurIPS 2026 papers
 - November 1, 2026: add UAI 2026, ICML 2026 papers
 - October 25, 2026: add EMNLP 2026 papers
 - October 18, 2026: add ACM MM 2026 papers
@@ -106,6 +107,10 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 - Sept 8, 2024 : add ICML 2024, KDD 2024, WWW 2024, SIGIR 2024, ICDE 2024, CVPR 2024 papers
  
 
+
+**LoG 2026**
+1. [Hyperbolic Graph Embedders for Link Prediction and Topology Reconstruction](https://arxiv.org/abs/2608.07029), LoG 2026 \
+*Robert Jankowski, Maksim Kitsak, Dorota Celińska-Kopczyńska*
 
 **BMVC 2026**
 1. [Hyper$^2$: Unleashing Hyperbolic Geometry's Full Potential via Dual-Space Consistency](https://arxiv.org/abs/2608.22238), BMVC 2026 \

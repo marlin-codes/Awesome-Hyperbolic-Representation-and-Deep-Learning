@@ -892,6 +892,9 @@ Noemie Jaquier, Leonel Rozo, Miguel Gonzalez-Duque, Viacheslav Borovitskiy, Tami
 ### [3.3 Graphs and Networked Data](#content)
 
 **General Network Representation**
+1. [Hyperbolic Graph Embedders for Link Prediction and Topology Reconstruction](https://arxiv.org/abs/2608.07029), LoG 2026 \
+*Robert Jankowski, Maksim Kitsak, Dorota Celińska-Kopczyńska*
+
 1. [Concorde: Geometry-Aware Link Prediction via Decoupled Energy Minimization](https://neurips.cc/virtual/2026/poster/150148), NeurIPS 2026 \
 *Ege Demirci, Ambuj K Singh*
 
