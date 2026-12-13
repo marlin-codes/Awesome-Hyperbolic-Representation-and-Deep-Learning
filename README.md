@@ -1,5 +1,5 @@
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/marlin-codes/Awesome-Hyperbolic-Graph-Representation-Learning?color=yellow)  ![Forks](https://img.shields.io/github/forks/marlin-codes/Awesome-Hyperbolic-Graph-Representation-Learning?color=blue&label=Fork)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Stars](https://img.shields.io/github/stars/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=yellow)  ![Forks](https://img.shields.io/github/forks/marlin-codes/Awesome-Hyperbolic-Representation-and-Deep-Learning?color=blue&label=Fork)
 
 ## Introduction
 
@@ -7,8 +7,20 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 **Survey paper:** [A Survey of Non-Euclidean Geometric Learning from Hyperbolic to Mixed-Curvature Spaces](https://hyperboliclearning.github.io/survey/)
 
+## Table of Contents
+
+[Latest Update](#latest-update) | [Papers by Conference](#papers-by-conference): [2026](#2026) · [2025](#2025) · [2024](#2024) | [Citation](#citation)
+
 <table>
-<tr><td colspan="2"><a href="#latest-update" style="color:#B22222">1. Latest Update</a></td></tr> 
+<tr><td colspan="2"><a href="papers.md#1-surveys-books-tools-tutorials" style="color:#B22222">1. Surveys, Books, Tools, Tutorials</a></td></tr>
+<tr>
+    <td>&ensp;<a href="papers.md#11-surveys">1.1 Surveys</a></td>
+    <td>&ensp;<a href="papers.md#12-books">1.2 Books</a></td>
+</tr>
+<tr>
+    <td>&ensp;<a href="papers.md#13-tools">1.3 Tools</a></td>
+    <td>&ensp;<a href="papers.md#14-tutorials">1.4 Tutorials</a></td>
+</tr>
 <tr><td colspan="2"><a href="papers.md#2-core-methods-and-geometry" style="color:#B22222">2. Core Methods and Geometry</a></td></tr>
 <tr>
     <td>&ensp;<a href="papers.md#21-hyperbolic-shallow-models-and-embeddings">2.1 Hyperbolic Shallow Models and Embeddings</a></td>
@@ -70,17 +82,15 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 </tr>
 </table>
 
-
-
-
 **Hyperbolic Slack Group**
 - Slack: https://join.slack.com/t/hyperboliclearning/shared_invite/zt-1qcqgtwfr-HpsRSzDhvkAEal6dOnKDvA
 - Website: https://hyperboliclearning.github.io/collection
 
+## [Latest Update](#table-of-contents)
 
-## [Latest Update](#content)
+- December 13, 2026: correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
 - November 30, 2026: add LoG 2026 paper 🔥
-- November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata 🔥
+- November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
 - November 1, 2026: add UAI 2026, ICML 2026 papers
 - October 25, 2026: add EMNLP 2026 papers
@@ -105,29 +115,13 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 - Dec 29, 2024 : update NeurIPS 2024 papers 
 - Dec 16, 2024 : add NeurIPS 2024 papers
 - Sept 8, 2024 : add ICML 2024, KDD 2024, WWW 2024, SIGIR 2024, ICDE 2024, CVPR 2024 papers
- 
 
+## Papers by Conference
 
-**LoG 2026**
-1. [Hyperbolic Graph Embedders for Link Prediction and Topology Reconstruction](https://arxiv.org/abs/2608.07029), LoG 2026 \
-*Robert Jankowski, Maksim Kitsak, Dorota Celińska-Kopczyńska*
+### 2026
 
-**BMVC 2026**
-1. [Hyper$^2$: Unleashing Hyperbolic Geometry's Full Potential via Dual-Space Consistency](https://arxiv.org/abs/2608.22238), BMVC 2026 \
-*Guantian Zheng, Haiyang Xu, Tianyu Gao*
+#### NeurIPS 2026
 
-**UAI 2026**
-1. [Hyperbolic Belief Propagation](https://proceedings.mlr.press/v337/cheng26a.html), UAI 2026 \
-*Zehua Cheng, Wei Dai, Jiahao Sun*
-
-**EMNLP 2026**
-1. [Manifold Embedding: A Point-to-Hyperplane Approach](https://aclanthology.org/2026.emnlp-main.1532/), EMNLP 2026 \
-*Xianglong Shi, Yunhan Jiang, Nicu Sebe, Ziheng Chen*
-
-1. [HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data](https://aclanthology.org/2026.emnlp-main.2492/), EMNLP 2026 \
-*Yun Luo, Zejiang He, Zhen Huang, Zhiliang Tian, Yanzhou Ma, Menglong Lu, Jingyuan Huang, Shanshan Liu, Faying Wu, Dongsheng Li*
-
-**NeurIPS 2026**
 1. [Concorde: Geometry-Aware Link Prediction via Decoupled Energy Minimization](https://neurips.cc/virtual/2026/poster/150148), NeurIPS 2026 \
 *Ege Demirci, Ambuj K Singh*
 
@@ -212,72 +206,73 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [The Implicit Bias of Hyperbolic Representation Learning for Multiclass Data: A Busemann Risk Perspective](https://neurips.cc/virtual/2026/poster/148340), NeurIPS 2026 \
 *Xingrun Li, Sho Kuno, Yusuke Mukuta, Xin Yang, Tatsuya Harada*
 
-**ECCV 2026**
-1. [Hyperbolic Hierarchical Clustering for Visual Representation Learning](https://eccv.ecva.net/virtual/2026/poster/3152), ECCV 2026 \
-*Jianan Wei, Guikun Chen, Zhiyuan Weng, Chunchao Guo, Yujia Wang, Wenguan Wang*
+#### BMVC 2026
 
-1. [HHA: Hierarchical Hyperbolic Constraints for Imperceptible Point Cloud Attacks](https://eccv.ecva.net/virtual/2026/poster/4287), ECCV 2026 \
-*Keke Tang, Yu Liao, Weilong Peng, Xiaofei Wang, Daizong Liu, Zhongyun Hua, Peican Zhu, Zhihong Tian*
+1. [Hyper$^2$: Unleashing Hyperbolic Geometry's Full Potential via Dual-Space Consistency](https://arxiv.org/abs/2608.22238), BMVC 2026 \
+*Guantian Zheng, Haiyang Xu, Tianyu Gao*
 
-1. [Rank-Aware Hyperbolic Alignment for Vision–Language Dataset Distillation](https://eccv.ecva.net/virtual/2026/poster/4352), ECCV 2026 \
-*Jongoh Jeong, Sun-Kyung Lee, KUK-JIN YOON*
+#### LoG 2026
 
-1. [Hierarchical Hyperbolic Representation Learning for Aerial-Ground Person Re-Identification](https://eccv.ecva.net/virtual/2026/poster/3795), ECCV 2026 \
-*Qiwei Yang*
+1. [Hyperbolic Graph Embedders for Link Prediction and Topology Reconstruction](https://arxiv.org/abs/2608.07029), LoG 2026 \
+*Robert Jankowski, Maksim Kitsak, Dorota Celińska-Kopczyńska*
 
-1. [ARGENT: Adaptive Hierarchical Image-Text Representations](https://eccv.ecva.net/virtual/2026/poster/5595), ECCV 2026 \
-*Chuong Huynh, Hossein Souri, Abhinav Kumar, Vitali Petsiuk, Deen Dayal Mohan, Suren Kumar*
+#### ACM MM 2026
 
-1. [HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding](https://eccv.ecva.net/virtual/2026/poster/5643), ECCV 2026 \
-*jiha jang, Hayeon Kim, Junghun James Kim, Chulwon Lee, Se Young Chun*
-
-**ACM MM 2026**
-1. [TARAM: Text-Anchor Guided Riemann Angle Matching for Replay-based Continual Learning](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [TARAM: Text-Anchor Guided Riemann Angle Matching for Replay-based Continual Learning](https://doi.org/10.1145/3767308.3836243), ACM MM 2026 \
 *Yuyang Chang, Yifan Jiao, Bing-Kun Bao*
 
-1. [Dynamic Margin CLAP: Adaptive Positive-Pair Margins for Audio-Text Retrieval](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [Dynamic Margin CLAP: Adaptive Positive-Pair Margins for Audio-Text Retrieval](https://doi.org/10.1145/3767308.3834970), ACM MM 2026 \
 *Haoran Liang, Fengshan Liu, Selene Zhu, Yueling Yang, Xuanting Li*
 
-1. [Geometric Guardrail: Manifold Geometric Constrainer for Noisy Multimodal Remote Sensing Image Feature Fusion](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [Geometric Guardrail: Manifold Geometric Constrainer for Noisy Multimodal Remote Sensing Image Feature Fusion](https://doi.org/10.1145/3767308.3835638), ACM MM 2026 \
 *Fangzhou Han, Zhizhuo Jiang, Yunming Ye, Yu Liu, You He*
 
-1. [Hyper-ReID: Granularity-Aware Hyperbolic Graph Learning for Multi-Modal Object Re-Identification](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [Hyper-ReID: Granularity-Aware Hyperbolic Graph Learning for Multi-Modal Object Re-Identification](https://doi.org/10.1145/3767308.3836504), ACM MM 2026 \
 *Shihao Li, Chenglong Li, Aihua Zheng, Jin Tang, Bin Luo*
 
-1. [HRaLLM: Hyperbolic Rough Aware Large Language Model for Multimodal Action Reasoning](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [HRaLLM: Hyperbolic Rough Aware Large Language Model for Multimodal Action Reasoning](https://doi.org/10.1145/3767308.3836140), ACM MM 2026 \
 *Haibo Li, Yaming Yang, Yaoxin Chen, Qicong Wang, Hongying Meng*
 
-1. [Fed-HDDH: A Hyperbolic Directional Diffusion Hypernetwork for Federated Learning](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [Fed-HDDH: A Hyperbolic Directional Diffusion Hypernetwork for Federated Learning](https://doi.org/10.1145/3767308.3835623), ACM MM 2026 \
 *Hui Wang, Renyu Yang, Hao Peng, Sun Jie, Yu Xiaolong, Jing Li, Tianyu Wo, Xudong Liu, Chao Tian, Jianwei Niu*
 
-1. [ECHO: Euclidean-Hyperbolic Correlational Network for Cross-Scale Multi-View Learning](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [ECHO: Euclidean-Hyperbolic Correlational Network for Cross-Scale Multi-View Learning](https://doi.org/10.1145/3767308.3836477), ACM MM 2026 \
 *Wendi Zhao, Shide Du, Zhiyong Xu, Yilin Wu, Weihong Lin, Yiqing Shi, Shiping Wang*
 
-1. [Exploring Imbalanced Building Damage Assessment via Hyperbolic Semantic-Consistent Contrastive Learning](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
-*Wenzhe Liu, Jiaxin Yan, Xiaohui Xu, Jianan Zhu, Zhongzhu Zhou, Mingrui Lao, Yuxiang Xie*
+1. [Exploring Imbalanced Building Damage Assessment via Hyperbolic Semantic-Consistent Contrastive Learning](https://doi.org/10.1145/3767308.3836299), ACM MM 2026 \
+*Wenzhe Liu, Yuxiang Xie, Jiaxin Yan, Jianan Zhu, Xiaohui Xu, Zhongzhu Zhou, Mingrui Lao*
 
-1. [HyPASE: Hyperbolic Geometry for Parameter-Efficient Speech Emotion Fine-Tuning Framework for Large Audio-Language Models](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [HyPASE: Hyperbolic Geometry for Parameter-Efficient Speech Emotion Fine-Tuning Framework for Large Audio-Language Models](https://doi.org/10.1145/3767308.3836601), ACM MM 2026 \
 *Tian Jin, Ruikang Zhang, Zefeng Zhao, Ding Luo, Jin Zeng*
 
-1. [MixCurv: Geometry-Aware Multimodal Clustering with Mixed-Curvature Experts](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [MixCurv: Geometry-Aware Multimodal Clustering with Mixed-Curvature Experts](https://doi.org/10.1145/3767308.3835948), ACM MM 2026 \
 *Zhixiang Li, Zhiwen Luo, Xue Han, Yujian Lee, Nizar Bouguila, Weifeng Su, Wentao Fan*
 
-1. [HyRAF: Reliability-Aware Multimodal Fusion in Hyperbolic Space for Robust Clinical Prediction](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [HyRAF: Reliability-Aware Multimodal Fusion in Hyperbolic Space for Robust Clinical Prediction](https://doi.org/10.1145/3767308.3835477), ACM MM 2026 \
 *Tianao Chen, Aotian Chen, Yuan Xue*
 
-1. [H2AL: Hyperbolic Hierarchy-aware Aggregative Learning for Registration-based Few-shot Medical Image Segmentation](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [H$^2$AL: Hyperbolic Hierarchy-aware Aggregative Learning for Registration-based Few-shot Medical Image Segmentation](https://doi.org/10.1145/3767308.3834907), ACM MM 2026 \
 *Jia Wang, Jiaming Cai, Zunying Hu, Zhanjie Wu, Jinyuan Liu, Hua Cheng, Yun Peng, Xin Fan*
 
-1. [CurvSpec: Adaptive Multi-Curvature Learning for Partial Relevant Video Retrieval](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [CurvSpec: Adaptive Multi-Curvature Learning for Partial Relevant Video Retrieval](https://doi.org/10.1145/3767308.3835167), ACM MM 2026 \
 *Zhen Liu, Letian Li, Jinpeng Wang, Shuzhao Xie, Yuzhi Huang, Jingyan Jiang, Zhi Wang*
 
-1. [HyperVOS: Video Object Segmentation via Hyperbolic Matching](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [HyperVOS: Video Object Segmentation via Hyperbolic Matching](https://doi.org/10.1145/3767308.3835633), ACM MM 2026 \
 *Aoran Yang, Xinnan Shi, Minyu Li, Jiaqing Fan*
 
-1. [HCNet: Hyperbolic Hierarchical Clause Network for Weakly Supervised Multi-task Visual Grounding](https://2026.acmmm.org/site/technical-programme.html), ACM MM 2026 \
+1. [HCNet: Hyperbolic Hierarchical Clause Network for Weakly Supervised Multi-task Visual Grounding](https://doi.org/10.1145/3767308.3836265), ACM MM 2026 \
 *Yi Tian, Cheng Yang, Qingbao Huang*
 
-**MICCAI 2026**
+#### EMNLP 2026
+
+1. [Manifold Embedding: A Point-to-Hyperplane Approach](https://aclanthology.org/2026.emnlp-main.1532/), EMNLP 2026 \
+*Xianglong Shi, Yunhan Jiang, Nicu Sebe, Ziheng Chen*
+
+1. [HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data](https://aclanthology.org/2026.emnlp-main.2492/), EMNLP 2026 \
+*Yun Luo, Zejiang He, Zhen Huang, Zhiliang Tian, Yanzhou Ma, Menglong Lu, Jingyuan Huang, Shanshan Liu, Faying Wu, Dongsheng Li*
+
+#### MICCAI 2026
+
 1. [Angular-Constrained Hyperbolic Learning for Hierarchical Multimodal Survival Prediction](https://papers.miccai.org/miccai-2026/0064-Paper4614.html), MICCAI 2026 \
 *Haotian Yang, Qing Zhang, Qingli Li, Yan Wang*
 
@@ -305,81 +300,70 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Image-mediated fMRI-to-caption generation with visual pathway tokens and hyperbolic alignment](https://papers.miccai.org/miccai-2026/0489-Paper2335.html), MICCAI 2026 \
 *Hyoungshin Choi, Youkyoung Lee, Bo-yong Park, Hyunjin Park*
 
-**RecSys 2026**
+#### RecSys 2026
+
 1. [Towards Efficient Hyperbolic Representation Learning for Recommender Systems](https://doi.org/10.1145/3773078.3831789), RecSys 2026 \
 *Tendai Mukande, Noel E. O Connor*
 
-**AISTATS 2026**
-1. [Hyperbolic Learning with Supervision from any Granularity](https://virtual.aistats.org/virtual/2026/poster/13707), AISTATS 2026 \
-*Mina GhadimiAtigh, Max van Spengler, Teng Long, Melika Ayoughi, Tejaswi Kasarla, Pascal Mettes*
+#### ECCV 2026
 
-1. [Ergodic and Subhomogeneous Dynamics in Hyperbolic Neural Networks](https://virtual.aistats.org/virtual/2026/poster/13530), AISTATS 2026 \
-*Nico Alvarado, Sebastian Burgos*
+1. [Hyperbolic Hierarchical Clustering for Visual Representation Learning](https://eccv.ecva.net/virtual/2026/poster/3152), ECCV 2026 \
+*Jianan Wei, Guikun Chen, Zhiyuan Weng, Chunchao Guo, Yujia Wang, Wenguan Wang*
 
-1. [Hyperbolic Part-Whole Image Segmentation](https://virtual.aistats.org/virtual/2026/poster/13361), AISTATS 2026 \
-*Mikhail Vlasenko, Mina GhadimiAtigh, Pascal Mettes*
+1. [HHA: Hierarchical Hyperbolic Constraints for Imperceptible Point Cloud Attacks](https://eccv.ecva.net/virtual/2026/poster/4287), ECCV 2026 \
+*Keke Tang, Yu Liao, Weilong Peng, Xiaofei Wang, Daizong Liu, Zhongyun Hua, Peican Zhu, Zhihong Tian*
 
-**WACV 2026**
-1. [Lorentz Entailment Cone for Semantic Segmentation](https://openaccess.thecvf.com/content/WACV2026/html/Hasan_Lorentz_Entailment_Cone_for_Semantic_Segmentation_WACV_2026_paper.html), WACV 2026 \
-*Zahid Hasan, Masud Ahmed, Nirmalya Roy*
+1. [Rank-Aware Hyperbolic Alignment for Vision–Language Dataset Distillation](https://eccv.ecva.net/virtual/2026/poster/4352), ECCV 2026 \
+*Jongoh Jeong, Sun-Kyung Lee, KUK-JIN YOON*
 
-1. [Dual-Domain Multimodal Hyperbolic Fusion for Cardiopulmonary Disease Diagnosis in Emergency Care](https://openaccess.thecvf.com/content/WACV2026/html/Nan_Dual-Domain_Multimodal_Hyperbolic_Fusion_for_Cardiopulmonary_Disease_Diagnosis_in_Emergency_WACV_2026_paper.html), WACV 2026 \
-*Ke Nan, Maggie Samaan, Benjamin Burns, Xia Ning, Yuchi Han, Yuan Xue*
+1. [Hierarchical Hyperbolic Representation Learning for Aerial-Ground Person Re-Identification](https://eccv.ecva.net/virtual/2026/poster/3795), ECCV 2026 \
+*Qiwei Yang*
 
-**CVPR 2026**
-1. [Hyperbolic Prototype Learning with Uncertainty-Aware Consistency for Continual Test-Time Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Gole_Hyperbolic_Prototype_Learning_with_Uncertainty-Aware_Consistency_for_Continual_Test-Time_Segmentation_CVPR_2026_paper.html), CVPR 2026 \
-*Siddhant Gole, Akash Pal, Amit More, S Divakar Bhat, Subhasis Chaudhuri, Biplab Banerjee*
+1. [ARGENT: Adaptive Hierarchical Image-Text Representations](https://eccv.ecva.net/virtual/2026/poster/5595), ECCV 2026 \
+*Chuong Huynh, Hossein Souri, Abhinav Kumar, Vitali Petsiuk, Deen Dayal Mohan, Suren Kumar*
 
-1. [GeoWorld: Geometric World Models](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_GeoWorld_Geometric_World_Models_CVPR_2026_paper.html), CVPR 2026 \
-*Zeyu Zhang, Danning Li, Ian Reid, Richard Hartley*
+1. [HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding](https://eccv.ecva.net/virtual/2026/poster/5643), ECCV 2026 \
+*jiha jang, Hayeon Kim, Junghun James Kim, Chulwon Lee, Se Young Chun*
 
-1. [HiTag: Hierarchical Image Tagging with Hyperbolic Vision-Language Modeling](https://bjxdw.github.io/), CVPR 2026 \
-*Yi Yang, Ziyue Peng, Kang Zhang, Xincheng Tan, Fan Lu, Jingting Ding, Kecheng Zheng, Minfeng Zhu, Wei Chen*
+#### UAI 2026
 
-1. [HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Woo_HypeVPR_Exploring_Hyperbolic_Space_for_Perspective_to_Equirectangular_Visual_Place_CVPR_2026_paper.html), CVPR 2026 \
-*Suhan Woo, Seongwon Lee, Jinwoo Jang, Euntai Kim*
+1. [Hyperbolic Belief Propagation](https://proceedings.mlr.press/v337/cheng26a.html), UAI 2026 \
+*Zehua Cheng, Wei Dai, Jiahao Sun*
 
-1. [Learning Hierarchical Hyperbolic Mixture Model for Part-aware 3D Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Hierarchical_Hyperbolic_Mixture_Model_for_Part-aware_3D_Generation_CVPR_2026_paper.html), CVPR 2026 \
-*Qitong Yang, Mingtao Feng, Zijie Wu, Huixin Zhu, Weisheng Dong, Yaonan Wang, Ajmal Mian*
+#### IJCAI-ECAI 2026
 
-1. [Hyperbolic Relational Prompts for Intersectional Fairness in Medical VLMs](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Hyperbolic_Relational_Prompts_for_Intersectional_Fairness_in_Medical_VLMs_CVPR_2026_paper.html), CVPR 2026 \
-*Jiayu Qian, Zongxian Yang, Guanxing Chen, Pengwei Hu, KC Tan, Yan Wang, Yu-An Huang, Zhi-An Huang*
+1. [HiCD: Hyperbolic Insight Through Decomposed Educational Graphs for Long-Tailed Cognitive Diagnosis](https://2026.ijcai.org/accepted-papers/), IJCAI-ECAI 2026 \
+*Shengwei Ji, Wenli Wang, Yongqiang Xie, Fei Liu, Yonghui Yang*
 
-1. [HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HyperST_Hierarchical_Hyperbolic_Learning_for_Spatial_Transcriptomics_Prediction_CVPR_2026_paper.html), CVPR 2026 \
-*Chen Zhang, Yilu An, Ying Chen, Hao Li, Xitong Ling, Lihao Liu, Junjun He, Yuxiang Lin, Zihui Wang, Rongshan Yu*
+#### KDD 2026
 
-1. [Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html), CVPR 2026 \
-*Huimin Li, Boxuan Hu, Yulin Zhang, Xiuzhuang Zhou, Junlin Hu*
+1. [Breaking Information Cocoons: A Hyperbolic Framework for Balancing Exploration and Exploitation in Recommender Systems](https://arxiv.org/abs/2411.13865), KDD 2026 \
+*Qiyao Ma, Menglin Yang, Mingxuan Ju, Tong Zhao, Neil Shah, Rex Ying*
 
-1. [H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html), CVPR 2026 \
-*Jiaqi Yang, Wenting Chen, Xiangjian He, Yuanbai Li, Sen Yang, Linlin Shen, Xiaohan Xing*
+1. [Mitigating Privacy Risks in Graph Condensation from a Hyperbolic Geometry Perspective](https://dl.acm.org/doi/10.1145/3770854.3780335), KDD 2026 \
+*Yuecen Wei, Liu Yang, Beining Yang, Qingyun Sun, Hao Peng, Tianyu Wo, Chunming Hu, Xingcheng Fu*
 
-1. [Hyperbolic Gramian Volumes for Multimodal Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Na_Hyperbolic_Gramian_Volumes_for_Multimodal_Alignment_CVPR_2026_paper.html), CVPR 2026 \
-*Saiyang Na, Feng Jiang, Qifeng Zhou, Wenliang Zhong, Thao M. Dang, Yuzhi Guo, Hehuan Ma, Chunyuan Li, Weizhi An, Junzhou Huang*
+1. [Generalizing Graph Foundation Models via Hyperbolic Retrieval-Augmented Generation](https://dl.acm.org/doi/10.1145/3770855.3817750), KDD 2026 \
+*Yifan Jin, Qirui Ji, Bin Qin, Jiangmeng Li, Lixiang Liu, Fuchun Sun, Changwen Zheng*
 
-1. [Hyperbolic Busemann Neural Networks](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Hyperbolic_Busemann_Neural_Networks_CVPR_2026_paper.html), CVPR 2026 \
-*Ziheng Chen, Bernhard Schölkopf, Nicu Sebe*
+#### SIGIR 2026
 
-1. [Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Uncertainty-guided_Compositional_Alignment_with_Part-to-Whole_Semantic_Representativeness_in_Hyperbolic_Vision-Language_CVPR_2026_paper.html), CVPR 2026 \
-*Hayeon Kim, Ji Ha Jang, Junghun James Kim, Se Young Chun*
+1. [Multi-Perspective Driven Expected Location Preferences for Next POI Recommendations](https://sigir2026.org/SIGIR2026_program.pdf), SIGIR 2026 \
+*Pengxiang Lan, Enneng Yang, Yuliang Liang, Jianzhe Zhao, Guibing Guo, Hai Zhao*
 
-**ICLR 2026**
-1. [Understanding and Improving Hyperbolic Deep Reinforcement Learning](https://openreview.net/forum?id=7rfdenlP1L), ICLR 2026 Poster \
-*Timo Klein, Thomas Lang, Andrii Shkabrii, Alexander Sturm, Kevin Sidak, Lukas Miklautz, Claudia Plant, Yllka Velaj, Sebastian Tschiatschek*
+1. [StAR: Adaptive Structure-Aware Reranking for Semantic–Structural Alignment in GraphRAG](https://sigir2026.org/SIGIR2026_program.pdf), SIGIR 2026 (Short Paper) \
+*Junghyun Oh, Sungsu Lim*
 
-1. [PoinnCARE: Hyperbolic Multi-Modal Learning for Enzyme Classification](https://openreview.net/forum?id=dGxAYNK6JU), ICLR 2026 Poster \
-*Kun Xie, Peng Zhou, Xingyi Zhang, Wei Liu, Peilin Zhao, Sibo Wang, Biaobin Jiang*
+1. [HALO: Hyperbolic Adaptation via LoRA Overlay for Hierarchy-Aware Cross-Modal Retrieval](https://sigir2026.org/en-AU/pages/program/accepted-papers), SIGIR 2026 (Short Paper) \
+*Teng Long, Andrew Yates*
 
-1. [The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning](https://openreview.net/forum?id=oq4jXWaFyH), ICLR 2026 Poster \
-*Weilin Zhou*
+#### MIDL 2026
 
-1. [Intrinsic Lorentz Neural Network](https://openreview.net/forum?id=NNnkLi1ALt), ICLR 2026 Poster \
-*Xianglong Shi, Ziheng Chen, Yunhan Jiang, Nicu Sebe*
+1. [Hyperbolic U-Net for Robust Medical Image Segmentation](https://proceedings.mlr.press/v315/mishra26a.html), MIDL 2026 \
+*Swasti S. Mishra, Max van Spengler, Erwin Berkhout, Pascal Mettes*
 
-1. [PHyCLIP: $\ell_1$-Product of Hyperbolic Factors Unifies Hierarchy and Compositionality in Vision-Language Representation Learning](https://openreview.net/forum?id=I3Ct1eDmVI), ICLR 2026 Poster \
-*Daiki Yoshikawa, Takashi Matsubara*
+#### ICML 2026
 
-**ICML 2026**
 1. [Attend to Anything: Foundation Model for Unified Human Attention Modeling](https://proceedings.mlr.press/v306/zhao26bc.html), ICML 2026 \
 *Wenzhuo Zhao, Ronghao Xian, Keren Fu, Qijun Zhao*
 
@@ -440,11 +424,8 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Text-Driven Fusion for Infrared and Visible Images: Achieving Image Scene Adaptation on Hyperbolic Space](https://icml.cc/virtual/2026/poster/62712), ICML 2026 \
 *Huan Kang, Hui Li, Tianyang Xu, Tao Zhou, Xiaojun Wu, Josef Kittler*
 
-**MIDL 2026**
-1. [Hyperbolic U-Net for Robust Medical Image Segmentation](https://proceedings.mlr.press/v315/mishra26a.html), MIDL 2026 \
-*Swasti S. Mishra, Max van Spengler, Erwin Berkhout, Pascal Mettes*
+#### ACL 2026
 
-**ACL 2026**
 1. [Beyond Single-View Detection: A Dual-Space Reasoning Framework for Interpretable Harmful Meme Understanding](https://aclanthology.org/2026.acl-long.480/), ACL 2026 \
 *Wenqing Hou, Hongkui Tu, Ye Wang, Yue Zhang, Yuying Liu, Dong Zhu, Liqun Gao, Bin Zhou*
 
@@ -463,44 +444,103 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [LOTUS: Evolving Multimodal Unlearning via Hyperbolic Entailment and Lorentz Transport](https://aclanthology.org/2026.acl-long.2195/), ACL 2026 \
 *Zekun Wang, Jingjie Zeng, Yingxu Li, Hongfei Lin, Liang Yang*
 
-**ACL Findings 2026**
+#### ACL Findings 2026
+
 1. [HypEHR: Hyperbolic Modeling of Electronic Health Records for Efficient Question Answering](https://aclanthology.org/2026.findings-acl.527/), Findings of ACL 2026 \
 *Yuyu Liu, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma*
 
-**KDD 2026**
-1. [Breaking Information Cocoons: A Hyperbolic Framework for Balancing Exploration and Exploitation in Recommender Systems](https://arxiv.org/abs/2411.13865), KDD 2026 \
-*Qiyao Ma, Menglin Yang, Mingxuan Ju, Tong Zhao, Neil Shah, Rex Ying*
+#### TheWebConf 2026
 
-1. [Mitigating Privacy Risks in Graph Condensation from a Hyperbolic Geometry Perspective](https://dl.acm.org/doi/10.1145/3770854.3780335), KDD 2026 \
-*Yuecen Wei, Liu Yang, Beining Yang, Qingyun Sun, Hao Peng, Tianyu Wo, Chunming Hu, Xingcheng Fu*
+1. [SLFM: Semi-Supervised Local Community Detection Based on Hyperbolic Flow Matching](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
+*Haixu Xiong, Li Sun, Yun Xiong, Suyang Zhou, Hongrun Ren, Yangyong Zhu*
 
-1. [Generalizing Graph Foundation Models via Hyperbolic Retrieval-Augmented Generation](https://dl.acm.org/doi/10.1145/3770855.3817750), KDD 2026 \
-*Yifan Jin, Qirui Ji, Bin Qin, Jiangmeng Li, Lixiang Liu, Fuchun Sun, Changwen Zheng*
+1. [C-HyPOD: Causal Hyperbolic Learning with Prototype Orthogonal Disentanglement for Graph Out-of-Distribution Recommendation](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
+*Jiahao Liang, Yutian Xiao, Haoran Yang, Zhiwen Yu, Jia-Nan Liu, Kaixiang Yang*
 
-**NeurIPS 2025**
-1. [HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts](https://arxiv.org/abs/2505.24722), NeurIPS 2025 \
-*Neil He, Rishabh Anand, Hiren Madhu, Ali Maatouk, Smita Krishnaswamy, Leandros Tassiulas, Menglin Yang, Rex Ying*
+1. [Hyperbolic Multimodal Generative Representation Learning for Generalized Zero-Shot Multimodal Information Extraction](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
+*Baohang Zhou, Kehui Song, Rize Jin, Yu Zhao, Xuhui Sui, Xinying Qian, Xingyue Guo, Ying Zhang*
 
-1. [Hyperbolic Fine-Tuning for Large Language Models](https://neurips.cc/virtual/2025/poster/117823), NeurIPS 2025 (Spotlight) \
-*Menglin Yang, Ram Samarth B B, Aosong Feng, Bo Xiong, Jiahong Liu, Irwin King, Rex Ying*
+#### CVPR 2026
 
-1. [HyperET: Efficient Training in Hyperbolic Space for Multi-modal Large Language Models](https://neurips.cc/virtual/2025/poster/118372), NeurIPS 2025 (Oral) \
-*Zelin Peng, Zhengqin Xu, Qingyang Liu, Xiaokang Yang, Wei Shen*
+1. [Hyperbolic Prototype Learning with Uncertainty-Aware Consistency for Continual Test-Time Segmentation](https://openaccess.thecvf.com/content/CVPR2026/html/Gole_Hyperbolic_Prototype_Learning_with_Uncertainty-Aware_Consistency_for_Continual_Test-Time_Segmentation_CVPR_2026_paper.html), CVPR 2026 \
+*Siddhant Gole, Akash Pal, Amit More, S Divakar Bhat, Subhasis Chaudhuri, Biplab Banerjee*
 
-1. [Hyperbolic Dataset Distillation](https://arxiv.org/abs/2505.24623), [Code](https://github.com/Guang000/HDD), NeurIPS 2025 \
-*Wenyuan Li, Guang Li, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
+1. [GeoWorld: Geometric World Models](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_GeoWorld_Geometric_World_Models_CVPR_2026_paper.html), CVPR 2026 \
+*Zeyu Zhang, Danning Li, Ian Reid, Richard Hartley*
 
-1. [Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation](https://arxiv.org/abs/2506.00129), [Code](https://github.com/ed-fish/geo-sign), NeurIPS 2025 \
-*Edward Fish, Richard Bowden*
+1. [HiTag: Hierarchical Image Tagging with Hyperbolic Vision-Language Modeling](https://bjxdw.github.io/), CVPR 2026 \
+*Yi Yang, Ziyue Peng, Kang Zhang, Xincheng Tan, Fan Lu, Jingting Ding, Kecheng Zheng, Minfeng Zhu, Wei Chen*
 
-**NeurIPS 2025 Workshop**
-1. [Hyperbolic Multimodal Representation Learning for Biological Taxonomies](https://arxiv.org/abs/2508.16744), NeurIPS 2025 Workshop on Imageomics \
-*ZeMing Gong, Chuanqi Tang, Xiaoliang Huo, Nicholas Pellegrino, Austin T. Wang, Graham W. Taylor, Angel X. Chang, Scott C. Lowe, Joakim Bruslund Haurum*
+1. [HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition](https://openaccess.thecvf.com/content/CVPR2026/html/Woo_HypeVPR_Exploring_Hyperbolic_Space_for_Perspective_to_Equirectangular_Visual_Place_CVPR_2026_paper.html), CVPR 2026 \
+*Suhan Woo, Seongwon Lee, Jinwoo Jang, Euntai Kim*
 
-1. [Hyperbolic Few-Shot Learning for Taxonomic Plant Classification](https://openreview.net/forum?id=7F9ObzcT7I), NeurIPS 2025 Workshop on Imageomics \
-*Mithil Shah*
+1. [Learning Hierarchical Hyperbolic Mixture Model for Part-aware 3D Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Hierarchical_Hyperbolic_Mixture_Model_for_Part-aware_3D_Generation_CVPR_2026_paper.html), CVPR 2026 \
+*Qitong Yang, Mingtao Feng, Zijie Wu, Huixin Zhu, Weisheng Dong, Yaonan Wang, Ajmal Mian*
 
-**AAAI 2026**
+1. [Hyperbolic Relational Prompts for Intersectional Fairness in Medical VLMs](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Hyperbolic_Relational_Prompts_for_Intersectional_Fairness_in_Medical_VLMs_CVPR_2026_paper.html), CVPR 2026 \
+*Jiayu Qian, Zongxian Yang, Guanxing Chen, Pengwei Hu, KC Tan, Yan Wang, Yu-An Huang, Zhi-An Huang*
+
+1. [HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HyperST_Hierarchical_Hyperbolic_Learning_for_Spatial_Transcriptomics_Prediction_CVPR_2026_paper.html), CVPR 2026 \
+*Chen Zhang, Yilu An, Ying Chen, Hao Li, Xitong Ling, Lihao Liu, Junjun He, Yuxiang Lin, Zihui Wang, Rongshan Yu*
+
+1. [Hyperbolic Defect Feature Synthesis for Few-Shot Defect Classification](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyperbolic_Defect_Feature_Synthesis_for_Few-Shot_Defect_Classification_CVPR_2026_paper.html), CVPR 2026 \
+*Huimin Li, Boxuan Hu, Yulin Zhang, Xiuzhuang Zhou, Junlin Hu*
+
+1. [H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html), CVPR 2026 \
+*Jiaqi Yang, Wenting Chen, Xiangjian He, Yuanbai Li, Sen Yang, Linlin Shen, Xiaohan Xing*
+
+1. [Hyperbolic Gramian Volumes for Multimodal Alignment](https://openaccess.thecvf.com/content/CVPR2026/html/Na_Hyperbolic_Gramian_Volumes_for_Multimodal_Alignment_CVPR_2026_paper.html), CVPR 2026 \
+*Saiyang Na, Feng Jiang, Qifeng Zhou, Wenliang Zhong, Thao M. Dang, Yuzhi Guo, Hehuan Ma, Chunyuan Li, Weizhi An, Junzhou Huang*
+
+1. [Hyperbolic Busemann Neural Networks](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Hyperbolic_Busemann_Neural_Networks_CVPR_2026_paper.html), CVPR 2026 \
+*Ziheng Chen, Bernhard Schölkopf, Nicu Sebe*
+
+1. [Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Uncertainty-guided_Compositional_Alignment_with_Part-to-Whole_Semantic_Representativeness_in_Hyperbolic_Vision-Language_CVPR_2026_paper.html), CVPR 2026 \
+*Hayeon Kim, Ji Ha Jang, Junghun James Kim, Se Young Chun*
+
+#### AISTATS 2026
+
+1. [Hyperbolic Learning with Supervision from any Granularity](https://virtual.aistats.org/virtual/2026/poster/13707), AISTATS 2026 \
+*Mina GhadimiAtigh, Max van Spengler, Teng Long, Melika Ayoughi, Tejaswi Kasarla, Pascal Mettes*
+
+1. [Ergodic and Subhomogeneous Dynamics in Hyperbolic Neural Networks](https://virtual.aistats.org/virtual/2026/poster/13530), AISTATS 2026 \
+*Nico Alvarado, Sebastian Burgos*
+
+1. [Hyperbolic Part-Whole Image Segmentation](https://virtual.aistats.org/virtual/2026/poster/13361), AISTATS 2026 \
+*Mikhail Vlasenko, Mina GhadimiAtigh, Pascal Mettes*
+
+#### ICLR 2026
+
+1. [Understanding and Improving Hyperbolic Deep Reinforcement Learning](https://openreview.net/forum?id=7rfdenlP1L), ICLR 2026 Poster \
+*Timo Klein, Thomas Lang, Andrii Shkabrii, Alexander Sturm, Kevin Sidak, Lukas Miklautz, Claudia Plant, Yllka Velaj, Sebastian Tschiatschek*
+
+1. [PoinnCARE: Hyperbolic Multi-Modal Learning for Enzyme Classification](https://openreview.net/forum?id=dGxAYNK6JU), ICLR 2026 Poster \
+*Kun Xie, Peng Zhou, Xingyi Zhang, Wei Liu, Peilin Zhao, Sibo Wang, Biaobin Jiang*
+
+1. [The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning](https://openreview.net/forum?id=oq4jXWaFyH), ICLR 2026 Poster \
+*Weilin Zhou*
+
+1. [Intrinsic Lorentz Neural Network](https://openreview.net/forum?id=NNnkLi1ALt), ICLR 2026 Poster \
+*Xianglong Shi, Ziheng Chen, Yunhan Jiang, Nicu Sebe*
+
+1. [PHyCLIP: $\ell_1$-Product of Hyperbolic Factors Unifies Hierarchy and Compositionality in Vision-Language Representation Learning](https://openreview.net/forum?id=I3Ct1eDmVI), ICLR 2026 Poster \
+*Daiki Yoshikawa, Takashi Matsubara*
+
+#### WACV 2026
+
+1. [Lorentz Entailment Cone for Semantic Segmentation](https://openaccess.thecvf.com/content/WACV2026/html/Hasan_Lorentz_Entailment_Cone_for_Semantic_Segmentation_WACV_2026_paper.html), WACV 2026 \
+*Zahid Hasan, Masud Ahmed, Nirmalya Roy*
+
+1. [Dual-Domain Multimodal Hyperbolic Fusion for Cardiopulmonary Disease Diagnosis in Emergency Care](https://openaccess.thecvf.com/content/WACV2026/html/Nan_Dual-Domain_Multimodal_Hyperbolic_Fusion_for_Cardiopulmonary_Disease_Diagnosis_in_Emergency_WACV_2026_paper.html), WACV 2026 \
+*Ke Nan, Maggie Samaan, Benjamin Burns, Xia Ning, Yuchi Han, Yuan Xue*
+
+#### WSDM 2026
+
+1. [PR-CapsNet: Pseudo-Riemannian Capsule Network with Adaptive Curvature Routing for Graph Learning](https://wsdm-conference.org/2026/index.php/accepted-papers/), WSDM 2026 \
+*Ye Qin, Jingchao Wang, Yang Shi, Haiying Huang, Junxu Li, Weijian Liu, Tinghui Chen, Jinghui Qin*
+
+#### AAAI 2026
+
 1. [Learning Protein–Ligand Binding in Hyperbolic Space](https://ojs.aaai.org/index.php/AAAI/article/view/37086), AAAI 2026 \
 *Jianhui Wang, Wenyu Zhu, Bowen Gao, Xin Hong, Ya-Qin Zhang, Wei-Ying Ma, Yanyan Lan*
 
@@ -531,84 +571,52 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Hyperbolic Continuous Structural Entropy for Hierarchical Clustering](https://ojs.aaai.org/index.php/AAAI/article/view/40035), AAAI 2026 \
 *Guangjie Zeng, Hao Peng, Angsheng Li, Li Sun, Chunyang Liu, Shengze Li, Yicheng Pan, Philip S. Yu*
 
-**IJCAI-ECAI 2026**
-1. [HiCD: Hyperbolic Insight Through Decomposed Educational Graphs for Long-Tailed Cognitive Diagnosis](https://2026.ijcai.org/accepted-papers/), IJCAI-ECAI 2026 \
-*Shengwei Ji, Wenli Wang, Yongqiang Xie, Fei Liu, Yonghui Yang*
+### 2025
 
-**TheWebConf 2026**
-1. [SLFM: Semi-Supervised Local Community Detection Based on Hyperbolic Flow Matching](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
-*Haixu Xiong, Li Sun, Yun Xiong, Suyang Zhou, Hongrun Ren, Yangyong Zhu*
+#### LoG 2025
 
-1. [C-HyPOD: Causal Hyperbolic Learning with Prototype Orthogonal Disentanglement for Graph Out-of-Distribution Recommendation](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
-*Jiahao Liang, Yutian Xiao, Haoran Yang, Zhiwen Yu, Jia-Nan Liu, Kaixiang Yang*
+1. [Hyperbolic Kernel Convolution: A Generic Framework](https://proceedings.mlr.press/v269/qu25a.html), LoG 2025 \
+*Eric Qu, Lige Zhang, Habib Debaya, Yue Wu, Dongmian Zou*
 
-1. [Hyperbolic Multimodal Generative Representation Learning for Generalized Zero-Shot Multimodal Information Extraction](https://www2026.thewebconf.org/accepted/research-tracks.html), TheWebConf 2026 \
-*Baohang Zhou, Kehui Song, Rize Jin, Yu Zhao, Xuhui Sui, Xinying Qian, Xingyue Guo, Ying Zhang*
+#### NeurIPS 2025
 
-**SIGIR 2026**
-1. [Multi-Perspective Driven Expected Location Preferences for Next POI Recommendations](https://sigir2026.org/SIGIR2026_program.pdf), SIGIR 2026 \
-*Pengxiang Lan, Enneng Yang, Yuliang Liang, Jianzhe Zhao, Guibing Guo, Hai Zhao*
+1. [HELM: Hyperbolic Large Language Models via Mixture-of-Curvature Experts](https://arxiv.org/abs/2505.24722), NeurIPS 2025 \
+*Neil He, Rishabh Anand, Hiren Madhu, Ali Maatouk, Smita Krishnaswamy, Leandros Tassiulas, Menglin Yang, Rex Ying*
 
-1. [StAR: Adaptive Structure-Aware Reranking for Semantic–Structural Alignment in GraphRAG](https://sigir2026.org/SIGIR2026_program.pdf), SIGIR 2026 (Short Paper) \
-*Junghyun Oh, Sungsu Lim*
+1. [Hyperbolic Fine-Tuning for Large Language Models](https://neurips.cc/virtual/2025/poster/117823), NeurIPS 2025 (Spotlight) \
+*Menglin Yang, Ram Samarth B B, Aosong Feng, Bo Xiong, Jiahong Liu, Irwin King, Rex Ying*
 
-1. [HALO: Hyperbolic Adaptation via LoRA Overlay for Hierarchy-Aware Cross-Modal Retrieval](https://sigir2026.org/en-AU/pages/program/accepted-papers), SIGIR 2026 (Short Paper) \
-*Teng Long, Andrew Yates*
+1. [HyperET: Efficient Training in Hyperbolic Space for Multi-modal Large Language Models](https://neurips.cc/virtual/2025/poster/118372), NeurIPS 2025 (Oral) \
+*Zelin Peng, Zhengqin Xu, Qingyang Liu, Xiaokang Yang, Wei Shen*
 
-**WSDM 2026**
-1. [PR-CapsNet: Pseudo-Riemannian Capsule Network with Adaptive Curvature Routing for Graph Learning](https://wsdm-conference.org/2026/index.php/accepted-papers/), WSDM 2026 \
-*Ye Qin, Jingchao Wang, Yang Shi, Haiying Huang, Junxu Li, Weijian Liu, Tinghui Chen, Jinghui Qin*
+1. [Hyperbolic Dataset Distillation](https://arxiv.org/abs/2505.24623), [Code](https://github.com/Guang000/HDD), NeurIPS 2025 \
+*Wenyuan Li, Guang Li, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
 
-**EMNLP 2025**
+1. [Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation](https://arxiv.org/abs/2506.00129), [Code](https://github.com/ed-fish/geo-sign), NeurIPS 2025 \
+*Edward Fish, Richard Bowden*
+
+#### NeurIPS 2025 Workshop
+
+1. [Hyperbolic Multimodal Representation Learning for Biological Taxonomies](https://arxiv.org/abs/2508.16744), NeurIPS 2025 Workshop on Imageomics \
+*ZeMing Gong, Chuanqi Tang, Xiaoliang Huo, Nicholas Pellegrino, Austin T. Wang, Graham W. Taylor, Angel X. Chang, Scott C. Lowe, Joakim Bruslund Haurum*
+
+1. [Hyperbolic Few-Shot Learning for Taxonomic Plant Classification](https://openreview.net/forum?id=7F9ObzcT7I), NeurIPS 2025 Workshop on Imageomics \
+*Mithil Shah*
+
+#### EMNLP 2025
+
 1. [HyperKGR: Knowledge Graph Reasoning in Hyperbolic Space with Graph Neural Network Encoding Symbolic Path](https://aclanthology.org/2025.emnlp-main.1279/), EMNLP 2025 \
 *Lihui Liu*
 
-**EMNLP Findings 2025**
+#### EMNLP Findings 2025
+
 1. [Exploring Hyperbolic Hierarchical Structure for Multimodal Rumor Detection](https://aclanthology.org/2025.findings-emnlp.8/), Findings of EMNLP 2025 \
 *Md Mahbubur Rahman, Shufeng Hao, Chongyang Shi, An Lao, Jinyan Liu*
 
 1. [Human-Inspired Obfuscation for Model Unlearning: Local and Global Strategies with Hyperbolic Representations](https://aclanthology.org/2025.findings-emnlp.774/), Findings of EMNLP 2025 \
 *Zekun Wang, Jingjie Zeng, Yingxu Li, Liang Yang, Hongfei Lin*
 
-**WSDM 2025**
-1. [Review-Based Hyperbolic Cross-Domain Recommendation](https://www.wsdm-conference.org/2025/accepted-papers/), WSDM 2025 \
-*Yoonhyuk Choi, Jiho Choi, Taewook Ko*
-
-**RecSys 2025**
-1. [Learning geometry-aware recommender systems with manifold regularization](https://recsys.acm.org/recsys25/accepted-contributions/), RecSys 2025 (LBR) \
-*Zaira Zainulabidova, Julia Borisova, Alexander Hvatov*
-
-1. [Leveraging Geometric Insights in Hyperbolic Triplet Loss for Improved Recommendations](https://recsys.acm.org/recsys25/accepted-contributions/), RecSys 2025 (LBR) \
-*Viacheslav Yusupov, Maxim Rakhuba, Evgeny Frolov*
-
-**AISTATS 2025**
-1. [Knowledge Graph Completion with Mixed Geometry Tensor Factorization](https://proceedings.mlr.press/v258/yusupov25a.html), AISTATS 2025 \
-*Viacheslav Yusupov, Maxim Rakhuba, Evgeny Frolov*
-
-1. [Hyperbolic Prototypical Entailment Cones for Image Classification](https://proceedings.mlr.press/v258/fonio25a.html), AISTATS 2025 \
-*Samuele Fonio, Roberto Esposito, Marco Aldinucci*
-
-1. [Hyperboloid GPLVM for Discovering Continuous Hierarchies via Nonparametric Estimation](https://proceedings.mlr.press/v258/watanabe25a.html), AISTATS 2025 \
-*Koshi Watanabe, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
-
-1. [Variational Combinatorial Sequential Monte Carlo for Bayesian Phylogenetics in Hyperbolic Space](https://proceedings.mlr.press/v258/chen25f.html), AISTATS 2025 \
-*Alex Chen, Philippe Chlenski, Kenneth Munyuza, Antonio Khalil Moretti, Christian A. Naesseth, Itsik Pe'er*
-
-**LoG 2025**
-1. [Hyperbolic Kernel Convolution: A Generic Framework](https://proceedings.mlr.press/v269/qu25a.html), LoG 2025 \
-*Eric Qu, Lige Zhang, Habib Debaya, Yue Wu, Dongmian Zou*
-
-**KDD 2025**
-1. [Understanding and Mitigating Hyperbolic Dimensional Collapse in Graph Contrastive Learning](https://dl.acm.org/doi/abs/10.1145/3690624.3709249), KDD 2025 \
-*Yifei Zhang, Hao Zhu, Menglin Yang, Jiahong Liu, Rex Ying, Irwin King, Piotr Koniusz*
-
-1. [Lorentzian Residual Neural Networks](https://dl.acm.org/doi/10.1145/3690624.3709292), KDD 2025 \
-  *Neil He, Menglin Yang, Rex Ying*
-
-1. [Hyperbolic Deep Learning for Foundation Models: A Survey](https://arxiv.org/abs/2507.17787), KDD 2025 \
-  *Neil He, Hiren Madhu, Ngoc Bui, Menglin Yang, Rex Ying*
-
-**ICCV 2025**
+#### ICCV 2025
 
 1. [Enhancing Partially Relevant Video Retrieval with Hyperbolic Learning](https://arxiv.org/pdf/2507.17402),  [Code](https://github.com/lijun2005/ICCV25-HLFormer), ICCV 2025, \
 *Jun Li, Jinpeng Wang, Chaolei Tan, Niu Lian, Long Chen, Yaowei Wang, Min Zhang, Shu-Tao Xia, Bin Chen*
@@ -619,10 +627,38 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Learning Visual Hierarchies in Hyperbolic Space for Image Retrieval](https://arxiv.org/abs/2411.17490), ICCV 2025 \
 *Ziwei Wang, Sameera Ramasinghe, Chenchen Xu, Julien Monteil, Loris Bazzani, Thalaiyasingam Ajanthan*
 
-1. [Riemannian-Geometric Fingerprints of Generative Models](https://arxiv.org/abs/2506.22802), ICCV 2025 \
+1. [Riemannian-Geometric Fingerprints of Generative Models](https://openaccess.thecvf.com/content/ICCV2025/html/Song_Riemannian-Geometric_Fingerprints_of_Generative_Models_ICCV_2025_paper.html), ICCV 2025 \
 *Hae Jin Song, Laurent Itti*
 
-**ICML 2025**
+#### RecSys 2025
+
+1. [Learning geometry-aware recommender systems with manifold regularization](https://recsys.acm.org/recsys25/accepted-contributions/), RecSys 2025 (LBR) \
+*Zaira Zainulabidova, Julia Borisova, Alexander Hvatov*
+
+1. [Leveraging Geometric Insights in Hyperbolic Triplet Loss for Improved Recommendations](https://recsys.acm.org/recsys25/accepted-contributions/), RecSys 2025 (LBR) \
+*Viacheslav Yusupov, Maxim Rakhuba, Evgeny Frolov*
+
+#### KDD 2025
+
+1. [Understanding and Mitigating Hyperbolic Dimensional Collapse in Graph Contrastive Learning](https://dl.acm.org/doi/abs/10.1145/3690624.3709249), KDD 2025 \
+*Yifei Zhang, Hao Zhu, Menglin Yang, Jiahong Liu, Rex Ying, Irwin King, Piotr Koniusz*
+
+1. [Lorentzian Residual Neural Networks](https://dl.acm.org/doi/10.1145/3690624.3709292), KDD 2025 \
+  *Neil He, Menglin Yang, Rex Ying*
+
+1. [Hyperbolic Deep Learning for Foundation Models: A Survey](https://arxiv.org/abs/2507.17787), KDD 2025 \
+  *Neil He, Hiren Madhu, Ngoc Bui, Menglin Yang, Rex Ying*
+
+#### ACL Findings 2025
+
+1. [Multi-Hop Reasoning for Question Answering with Hyperbolic Representations](https://aclanthology.org/2025.findings-acl.908/), Findings of ACL 2025 \
+*Simon Welz, Lucie Flek, Akbar Karimi*
+
+1. [Lifelong Model Editing with Graph-Based External Memory](https://aclanthology.org/2025.findings-acl.690/), Findings of ACL 2025 \
+*Yash Kumar Atri, Ahmed Alaa, Thomas Hartvigsen*
+
+#### ICML 2025
+
 1. [Hyperbolic-PDE GNN: Spectral Graph Neural Networks in the Perspective of A System of Hyperbolic Partial Differential Equations](https://arxiv.org/abs/2505.23014), ICML 2025 \
 *Juwei Yue, Haikuo Li, Jiawei Sheng, Xiaodong Li, Taoyu Su, Tingwen Liu, Li Guo*
 
@@ -632,14 +668,14 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Low-distortion and GPU-compatible Tree Embeddings in Hyperbolic Space](https://arxiv.org/abs/2502.17130), ICML 2025 \
 *Max van Spengler, Pascal Mettes*
 
-1. [Learning Along the Arrow of Time: Hyperbolic Geometry for Backward-Compatible Representation Learning](https://arxiv.org/abs/2506.05826), ICML 2025 \ 
+1. [Learning Along the Arrow of Time: Hyperbolic Geometry for Backward-Compatible Representation Learning](https://arxiv.org/abs/2506.05826), ICML 2025 \
 *Ngoc Bui, Menglin Yang, Runjin Chen, Leonardo Neves, Mingxuan Ju, Zhitao Ying, Neil Shah, Tong Zhao*
 
 1. [Hyperbolic Graph Transformer for Collaborative Filtering](https://arxiv.org/abs/2502.15693), ICML 2025 \
 *Yang Xin, Xingrun Li, Heng Chang, Yang Jinze, Xihong Yang, Shengyu Tao, Maiko Shigeno, Ningkang Chang, Junfeng Wang, Dawei Yin, Erxue Min*
 
-1. [Mixed-Curvature Decision Trees and Random Forests](https://arxiv.org/abs/2410.13879), ICML 2025 \
-*Philippe Chlenski, Quentin Chu, Raiyan Khan, Kaizhu Du, Antonio Moretti, Itsik Pe'er*
+1. [Mixed-Curvature Decision Trees and Random Forests](https://proceedings.mlr.press/v267/chlenski25a.html), ICML 2025 \
+*Philippe Chlenski, Quentin Chu, Raiyan R. Khan, Kaizhu Du, Antonio Khalil Moretti, Itsik Pe'er*
 
 1. [A Mixed-Curvature based Pre-training Paradigm for Multi-Task Vehicle Routing Solver](https://openreview.net/forum?id=JsPyLqCgks), ICML 2025 \
 *Suyu Liu, Zhiguang Cao, Shanshan Feng, Yew Soon Ong*
@@ -647,7 +683,18 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Curvature-aware Graph Attention for PDEs on Manifolds](https://xiucheng.org/assets/pdfs/icml25-curv-gt.pdf), ICML 2025 \
 *Yunfeng Liao, Jiawen Guan, Xiucheng Li*
 
-**CVPR2025**
+#### SIGIR 2025
+
+1. [VoRec: Enhancing Recommendation with Voronoi Diagram in Hyperbolic Space](https://sigir2025.dei.unipd.it/accepted-papers.html), SIGIR 2025 \
+*Yong Chen, Li Li, Wei Peng, Songzhi Su*
+
+1. [Large Language Models Enhanced Hyperbolic Space Recommender Systems](https://arxiv.org/abs/2504.05694), SIGIR 2025 \
+*Wentao Cheng, Zhida Qin, Zexue Wu, Pengzhan Zhou, Tianyu Huang*
+
+1. [Hyperbolic Multi-Criteria Rating Recommendation](https://sigir2025.dei.unipd.it/accepted-papers.html), SIGIR 2025 \
+*Zhihao Guo, Ting Han, Peng Song, Chenjiao Feng, Kaixuan Yao, Jiye Liang*
+
+#### CVPR 2025
 
 1. [Hyperbolic Category Discovery](https://arxiv.org/abs/2504.06120), CVPR 2025 \
 *Yuanpei Liu, Zhenqi He, Kai Han*
@@ -664,41 +711,22 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Deep Change Monitoring: A Hyperbolic Representative Learning Framework and a Dataset for Long-term Fine-grained Tree Change Detection](https://arxiv.org/abs/2503.00643), CVPR 2025 \
 *Yante Li, Hanwen Qi, Haoyu Chen, Liang Xinlian, Guoying Zhao*
 
+#### AISTATS 2025
 
-**COLING 2025**
-1. [Graph Representation Learning in Hyperbolic Space via Dual-Masked](https://aclanthology.org/2025.coling-main.43/), COLING 2025 \
-*Rui Gong, Zuyun Jiang, Daren Zha*
+1. [Knowledge Graph Completion with Mixed Geometry Tensor Factorization](https://proceedings.mlr.press/v258/yusupov25a.html), AISTATS 2025 \
+*Viacheslav Yusupov, Maxim Rakhuba, Evgeny Frolov*
 
-1. [Partial Order-centered Hyperbolic Representation Learning for Few-shot Relation Extraction](https://aclanthology.org/2025.coling-main.101/), COLING 2025 \
-*Biao Hu, Zhen Huang, Minghao Hu, Pinglv Yang, Peng Qiao, Yong Dou, Zhilin Wang*
+1. [Hyperbolic Prototypical Entailment Cones for Image Classification](https://proceedings.mlr.press/v258/fonio25a.html), AISTATS 2025 \
+*Samuele Fonio, Roberto Esposito, Marco Aldinucci*
 
-1. [Jump To Hyperspace: Comparing Euclidean and Hyperbolic Loss Functions for Hierarchical Multi-Label Text Classification](https://aclanthology.org/2025.coling-main.287/), COLING 2025 \
-*Jens Van Nooten, Walter Daelemans*
+1. [Hyperboloid GPLVM for Discovering Continuous Hierarchies via Nonparametric Estimation](https://proceedings.mlr.press/v258/watanabe25a.html), AISTATS 2025 \
+*Koshi Watanabe, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
 
-1. [HYDEN: Hyperbolic Density Representations for Medical Images and Reports](https://aclanthology.org/2025.coling-main.420/), COLING 2025 \
-*Zhi Qiao, Linbin Han, Xiantong Zhen, Jiahong Gao, Zhen Qian*
+1. [Variational Combinatorial Sequential Monte Carlo for Bayesian Phylogenetics in Hyperbolic Space](https://proceedings.mlr.press/v258/chen25f.html), AISTATS 2025 \
+*Alex Chen, Philippe Chlenski, Kenneth Munyuza, Antonio Khalil Moretti, Christian A. Naesseth, Itsik Pe'er*
 
-**ACL Findings 2025**
-1. [Multi-Hop Reasoning for Question Answering with Hyperbolic Representations](https://aclanthology.org/2025.findings-acl.908/), Findings of ACL 2025 \
-*Simon Welz, Lucie Flek, Akbar Karimi*
+#### ICLR 2025
 
-1. [Lifelong Model Editing with Graph-Based External Memory](https://aclanthology.org/2025.findings-acl.690/), Findings of ACL 2025 \
-*Yash Kumar Atri, Ahmed Alaa, Thomas Hartvigsen*
-
-**SIGIR 2025**
-1. [VoRec: Enhancing Recommendation with Voronoi Diagram in Hyperbolic Space](https://sigir2025.dei.unipd.it/accepted-papers.html), SIGIR 2025 \
-*Yong Chen, Li Li, Wei Peng, Songzhi Su*
-
-1. [Large Language Models Enhanced Hyperbolic Space Recommender Systems](https://arxiv.org/abs/2504.05694), SIGIR 2025 \
-*Wentao Cheng, Zhida Qin, Zexue Wu, Pengzhan Zhou, Tianyu Huang*
-
-1. [Hyperbolic Multi-Criteria Rating Recommendation](https://sigir2025.dei.unipd.it/accepted-papers.html), SIGIR 2025 \
-*Zhihao Guo, Ting Han, Peng Song, Chenjiao Feng, Kaixuan Yao, Jiye Liang*
-
----
-
-
-**ICLR 2025**
 1. [Compositional Entailment Learning for Hyperbolic Vision-Language Models](https://openreview.net/forum?id=3i13Gev2hV), ICLR 2025 \
    Avik Pal, Max van Spengler, Guido Maria D'Amely di Melendugno, Alessandro Flaborea, Fabio Galasso, Pascal Mettes
 
@@ -714,8 +742,29 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Spectro-Riemannian Graph Neural Networks](https://openreview.net/forum?id=2MLvV7fvAz), ICLR 2025 \
    Karish Grover, Haiyang Yu, Xiang song, Qi Zhu, Han Xie, Vassilis N. Ioannidis, Christos Faloutsos
 
+#### WSDM 2025
 
-**NeurIPS 2024**
+1. [Review-Based Hyperbolic Cross-Domain Recommendation](https://www.wsdm-conference.org/2025/accepted-papers/), WSDM 2025 \
+*Yoonhyuk Choi, Jiho Choi, Taewook Ko*
+
+#### COLING 2025
+
+1. [Graph Representation Learning in Hyperbolic Space via Dual-Masked](https://aclanthology.org/2025.coling-main.43/), COLING 2025 \
+*Rui Gong, Zuyun Jiang, Daren Zha*
+
+1. [Partial Order-centered Hyperbolic Representation Learning for Few-shot Relation Extraction](https://aclanthology.org/2025.coling-main.101/), COLING 2025 \
+*Biao Hu, Zhen Huang, Minghao Hu, Pinglv Yang, Peng Qiao, Yong Dou, Zhilin Wang*
+
+1. [Jump To Hyperspace: Comparing Euclidean and Hyperbolic Loss Functions for Hierarchical Multi-Label Text Classification](https://aclanthology.org/2025.coling-main.287/), COLING 2025 \
+*Jens Van Nooten, Walter Daelemans*
+
+1. [HYDEN: Hyperbolic Density Representations for Medical Images and Reports](https://aclanthology.org/2025.coling-main.420/), COLING 2025 \
+*Zhi Qiao, Linbin Han, Xiantong Zhen, Jiahong Gao, Zhen Qian*
+
+### 2024
+
+#### NeurIPS 2024
+
 1. [Learning Structured Representations with Hyperbolic Embeddings](https://arxiv.org/abs/2412.01023), NeurIPS 2024 \
 Aditya Sinha, Siqi Zeng, Makoto Yamada, Han Zhao
 
@@ -728,21 +777,8 @@ Yuan He, Zhangdie Yuan, Jiaoyan Chen, Ian Horrocks
 1. [Non-Euclidean Mixture Model for Social Network Embedding](https://arxiv.org/pdf/2411.04876), NeurIPS 2024 \
 Roshni G. Iyer, Yewen Wang, Wei Wang, Yizhou Sun
 
+#### KDD 2024
 
-**ICML 2024**
-1. [Hyperbolic Active Learning for Semantic Segmentation under Domain Shift](https://proceedings.mlr.press/v235/franco24a.html), ICML 2024 \
-Luca Franco, Paolo Mandica, Konstantinos Kallidromitis, Devin Guillory, Yu-Teng Li, Trevor Darrell, Fabio Galasso
-
-1. [Hyperbolic Geometric Latent Diffusion Model for Graph Generation](https://proceedings.mlr.press/v235/fu24c.html), ICML 2024 \
-Xingcheng Fu · Yisen Gao · Yuecen Wei · Qingyun Sun · Hao Peng · Jianxin Li · Xianxian Li
-
-1. [Bringing Motion Taxonomies to Continuous Domains via GPLVM on Hyperbolic manifolds](https://proceedings.mlr.press/v235/jaquier24a.html), ICML 2024 \
-Noémie Jaquier, Leonel Rozo, Miguel González-Duque, Viacheslav Borovitskiy, Tamim Asfour
-
-1. [Hyperbolic Optimizer as a Dynamical System](https://proceedings.mlr.press/v235/alvarado24a.html), ICML 2024 \
-Nico Alvarado, Hans Lobel
-
-**KDD 2024**
 1. [Hypformer: Exploring Efficient Hyperbolic Transformer Fully in Hyperbolic Space](https://arxiv.org/abs/2407.01290), KDD 2024 \
 Menglin Yang, Harshit Verma, Delvin Ce Zhang, Jiahong Liu, Irwin King, Rex Ying
 
@@ -752,37 +788,32 @@ Ruikun Li, Huandong Wang, Jinghua Piao, Qingmin Liao, Yong Li
 1. [Improving Robustness of Hyperbolic Neural Networks by Lipschitz Analysis](https://dl.acm.org/doi/pdf/10.1145/3637528.3671875), KDD 2024 \
 Yuekang Li*, Yidan Mao*, Yifei Yang, Dongmian Zou
 
-**WWW 2024**
-1. [An Efficient Automatic Meta-Path Selection for Social Event Detection via Hyperbolic Space](https://dl.acm.org/doi/10.1145/3589334.3645526), WWW 2024 \
-Zitai Qiu. Congbo Ma, Jia Wu. Jian Yang
+#### ICML 2024
 
-**ICLR 2024**
-1. [Leveraging Hyperbolic Embeddings for Coarse-to-Fine Robot Design](https://arxiv.org/abs/2311.00462), ICLR 2024 \
-*Heng Dong, Junyu Zhang, Chongjie Zhang*
+1. [Hyperbolic Active Learning for Semantic Segmentation under Domain Shift](https://proceedings.mlr.press/v235/franco24a.html), ICML 2024 \
+Luca Franco, Paolo Mandica, Konstantinos Kallidromitis, Devin Guillory, Yu-Teng Li, Trevor Darrell, Fabio Galasso
 
-1. [Fully Hyperbolic Convolutional Neural Networks for Computer Vision](https://arxiv.org/abs/2303.15919), ICLR 2024 \
-*Ahmad Bdeir, Kristian Schwethelm, Niels Landwehr*
+1. [Hyperbolic Geometric Latent Diffusion Model for Graph Generation](https://proceedings.mlr.press/v235/fu24c.html), ICML 2024 \
+*Xingcheng Fu · Yisen Gao · Yuecen Wei · Qingyun Sun · Hao Peng · Jianxin Li · Xianxian Li*
 
-1. [Fast Hyperboloid Decision Tree Algorithms](https://arxiv.org/abs/2310.13841), ICLR 2024 \
-*Philippe Chlenski, Ethan Turok, Antonio Moretti, Itsik Pe'er*
+1. [Bringing Motion Taxonomies to Continuous Domains via GPLVM on Hyperbolic manifolds](https://proceedings.mlr.press/v235/jaquier24a.html), ICML 2024 \
+Noémie Jaquier, Leonel Rozo, Miguel González-Duque, Viacheslav Borovitskiy, Tamim Asfour
 
-1. [Shadow Cones: A Generalized Framework for Partial Order Embeddings](https://arxiv.org/abs/2305.15215), ICLR 2024 \
-*Tao Yu, Toni J.B. Liu, Albert Tseng, Christopher De Sa*
+1. [Hyperbolic Optimizer as a Dynamical System](https://proceedings.mlr.press/v235/alvarado24a.html), ICML 2024 \
+Nico Alvarado, Hans Lobel
 
-**SIGIR 2024**
-1. [MetaHKG: Meta Hyperbolic Learning for Few-shot Temporal Reasonin](https://dl.acm.org/doi/10.1145/3626772.3657711), SIGIR 2024 \
-Ruijie Wang, Yutong Zhang, Jinyang Li, Shengzhong Liu, Dachun Sun, Tianchen Wang, Tianshi Wang, Yizhuo Chen, Denizhan Kara and Tarek Abdelzaher
+#### SIGIR 2024
 
-**ICDE 2024**
-1. [Logical Relation Modeling and Mining in Hyperbolic Space for Recommendation](https://www.cs.emory.edu/~jyang71/files/logirec.pdf), ICDE 2024 \
-Yanchao Tan, Hang Lv, Zihao Zhou, Wenzhong Guo, Bo Xiong, Weiming Liu, Chaochao Chen, Shiping Wang, Carl Yang
+1. [MetaHKG: Meta Hyperbolic Learning for Few-shot Temporal Reasoning](https://dl.acm.org/doi/10.1145/3626772.3657711), SIGIR 2024 \
+*Ruijie Wang, Yutong Zhang, Jinyang Li, Shengzhong Liu, Dachun Sun, Tianchen Wang, Tianshi Wang, Yizhuo Chen, Denizhan Kara, Tarek Abdelzaher*
 
-**CVPR 2024**
+#### CVPR 2024
+
 1. [Rethinking Generalizable Face Anti-spoofing via Hierarchical Prototype-guided Distribution Refinement in Hyperbolic Space](https://openaccess.thecvf.com/content/CVPR2024/papers/Hu_Rethinking_Generalizable_Face_Anti-spoofing_via_Hierarchical_Prototype-guided_Distribution_Refinement_in_CVPR_2024_paper.pdf), CVPR 2024 \
 Chengyang Hu, Ke-Yue Zhang, Taiping Yao, Shouhong Ding, Lizhuang Ma
 
-1. [Improving Visual Recognition with Hyperbolical Visual Hierarchy Mapping](https://arxiv.org/abs/2404.00974), CVPR 2024 \
-Hyeongjun Kwon, Jinhyun Jang, Jin Kim, Kwonyoung Kim, Kwanghoon Sohn
+1. [Improving Visual Recognition with Hyperbolical Visual Hierarchy Mapping](https://openaccess.thecvf.com/content/CVPR2024/html/Kwon_Improving_Visual_Recognition_with_Hyperbolical_Visual_Hierarchy_Mapping_CVPR_2024_paper.html), CVPR 2024 \
+*Hyeongjun Kwon, Jinhyun Jang, Jin Kim, Kwonyoung Kim, Kwanghoon Sohn*
 
 1. [Hyperbolic Learning with Synthetic Captions for Open-World Detection](https://arxiv.org/abs/2404.05016), CVPR 2024 \
 Fanjie Kong, Yanbei Chen, Jiarui Cai, Davide Modolo
@@ -795,6 +826,30 @@ Sameera Ramasinghe Violetta Shevchenko Gil Avraham Ajanthan Thalaiyasingam
 
 1. [G^3-LQ: Marrying Hyperbolic Alignment with Explicit Semantic-Geometric Modeling for 3D Visual Grounding](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_G3-LQ_Marrying_Hyperbolic_Alignment_with_Explicit_Semantic-Geometric_Modeling_for_3D_CVPR_2024_paper.pdf), CVPR 2024 \
 Yuan Wang, Yali Li, Shengjin Wang
+
+#### WWW 2024
+
+1. [An Efficient Automatic Meta-Path Selection for Social Event Detection via Hyperbolic Space](https://dl.acm.org/doi/10.1145/3589334.3645526), WWW 2024 \
+Zitai Qiu. Congbo Ma, Jia Wu. Jian Yang
+
+#### ICDE 2024
+
+1. [Logical Relation Modeling and Mining in Hyperbolic Space for Recommendation](https://www.cs.emory.edu/~jyang71/files/logirec.pdf), ICDE 2024 \
+Yanchao Tan, Hang Lv, Zihao Zhou, Wenzhong Guo, Bo Xiong, Weiming Liu, Chaochao Chen, Shiping Wang, Carl Yang
+
+#### ICLR 2024
+
+1. [Leveraging Hyperbolic Embeddings for Coarse-to-Fine Robot Design](https://arxiv.org/abs/2311.00462), ICLR 2024 \
+*Heng Dong, Junyu Zhang, Chongjie Zhang*
+
+1. [Fully Hyperbolic Convolutional Neural Networks for Computer Vision](https://proceedings.iclr.cc/paper_files/paper/2024/hash/d0e83f2f6efb967577a7ec4239edefd5-Abstract-Conference.html), ICLR 2024 \
+*Ahmad Bdeir, Kristian Schwethelm, Niels Landwehr*
+
+1. [Fast Hyperboloid Decision Tree Algorithms](https://arxiv.org/abs/2310.13841), ICLR 2024 \
+*Philippe Chlenski, Ethan Turok, Antonio Moretti, Itsik Pe'er*
+
+1. [Shadow Cones: A Generalized Framework for Partial Order Embeddings](https://arxiv.org/abs/2305.15215), ICLR 2024 \
+*Tao Yu, Toni J.B. Liu, Albert Tseng, Christopher De Sa*
 
 ## Citation
 
