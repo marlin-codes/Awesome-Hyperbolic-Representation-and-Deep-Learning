@@ -88,7 +88,7 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## [Latest Update](#table-of-contents)
 
-- December 13, 2026: correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
+- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
 - November 30, 2026: add LoG 2026 paper 🔥
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
@@ -270,6 +270,11 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 1. [HyDRA: Hyperbolic Damage-aware Recovery and Adaptation for Robust Multimodal Sentiment Analysis with Incomplete Data](https://aclanthology.org/2026.emnlp-main.2492/), EMNLP 2026 \
 *Yun Luo, Zejiang He, Zhen Huang, Zhiliang Tian, Yanzhou Ma, Menglong Lu, Jingyuan Huang, Shanshan Liu, Faying Wu, Dongsheng Li*
+
+#### EMNLP Findings 2026
+
+1. [Riemannian Large Language Modeling](https://aclanthology.org/2026.findings-emnlp.2087/), Findings of EMNLP 2026 \
+*Shu Xu, Jiahong Liu, Wenhao Zhuang, Jiabao Li, Yefan Wang, Ming Sun, Menglin Yang*
 
 #### MICCAI 2026
 

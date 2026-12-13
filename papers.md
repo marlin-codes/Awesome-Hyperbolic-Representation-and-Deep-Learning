@@ -573,6 +573,9 @@ Martin Skrodzki, Hunter van Geffen, Nicolas F. Chaves-de-Plaza, Thomas Höllt, E
 1. [HyPASE: Hyperbolic Geometry for Parameter-Efficient Speech Emotion Fine-Tuning Framework for Large Audio-Language Models](https://doi.org/10.1145/3767308.3836601), ACM MM 2026 \
 *Tian Jin, Ruikang Zhang, Zefeng Zhao, Ding Luo, Jin Zeng*
 
+1. [Riemannian Large Language Modeling](https://aclanthology.org/2026.findings-emnlp.2087/), Findings of EMNLP 2026 \
+*Shu Xu, Jiahong Liu, Wenhao Zhuang, Jiabao Li, Yefan Wang, Ming Sun, Menglin Yang*
+
 1. [Language Models as Hierarchy Encoders](https://arxiv.org/abs/2401.11374), NeurIPS 2024 \
 Yuan He, Zhangdie Yuan, Jiaoyan Chen, Ian Horrocks
 
