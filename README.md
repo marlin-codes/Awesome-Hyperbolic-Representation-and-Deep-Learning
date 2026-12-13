@@ -88,7 +88,7 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## [Latest Update](#table-of-contents)
 
-- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
+- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
 - November 30, 2026: add LoG 2026 paper 🔥
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
@@ -538,6 +538,11 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 1. [Dual-Domain Multimodal Hyperbolic Fusion for Cardiopulmonary Disease Diagnosis in Emergency Care](https://openaccess.thecvf.com/content/WACV2026/html/Nan_Dual-Domain_Multimodal_Hyperbolic_Fusion_for_Cardiopulmonary_Disease_Diagnosis_in_Emergency_WACV_2026_paper.html), WACV 2026 \
 *Ke Nan, Maggie Samaan, Benjamin Burns, Xia Ning, Yuchi Han, Yuan Xue*
+
+#### ICBDML 2026
+
+1. [LLM Orchestration with Geometry-Aware Memory](https://doi.org/10.1109/ICBDML68582.2026.11544690), ICBDML 2026 \
+*Dhruv Mojila*
 
 #### WSDM 2026
 
