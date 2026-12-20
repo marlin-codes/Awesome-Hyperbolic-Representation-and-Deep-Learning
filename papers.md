@@ -73,6 +73,10 @@ This document contains detailed paper listings organized by subcategories. For t
     <td>&ensp;<a href="#47-environmental-monitoring">4.7 Environmental Monitoring</a></td>
     <td>&ensp;<a href="#48-multi-criteria-learning">4.8 Multi-Criteria Learning</a></td>
 </tr>
+<tr>
+    <td>&ensp;<a href="#49-reinforcement-learning">4.9 Reinforcement Learning</a></td>
+    <td></td>
+</tr>
 </table>
 
 ## [1. Surveys, Books, Tools, Tutorials](#table-of-contents)
@@ -187,6 +191,9 @@ Richard Nock, Ehsan Amid, Frank Nielsen, Alexander Soen, Manfred Warmuth
 
 ### [2.2 Hyperbolic Neural Networks](#table-of-contents)
 
+1. [Hyperbolic Manifold Constrained Tabular Neural Network](https://openreview.net/forum?id=rOdAP1POZz), ICLR 2027 \
+*Tian Li, Huizhi Liang, Lucy Robinson, Varun Ojha*
+
 1. [Building Transformation Layers for Riemannian Neural Networks](https://neurips.cc/virtual/2026/poster/151412), NeurIPS 2026 \
 *Ziheng Chen*
 
@@ -278,6 +285,9 @@ Jiwoong Park, Junho Cho, Hyung Jin Chang, Jin Young Choi
 
 ### [2.4 Attention, Transformers, and Sequence Models](#table-of-contents)
 
+1. [Hyperbolic Time Series Forecasting with Learnable Decomposition and Manifold Dynamics](https://openreview.net/forum?id=4SNnvv6LxP), ICLR 2027 \
+*Sarang Rajendra Patil, Vishal Fenn, Mengjia Xu*
+
 1. [Busemannformer: Horospherical Self-Attention for Hyperbolic Graph Transformers](https://neurips.cc/virtual/2026/poster/151890), NeurIPS 2026 \
 *Youheng Yao, Ziyao Zeng, Wenbo Liao, Tianqi Wang*
 
@@ -348,6 +358,9 @@ Nico Alvarado, Hans Lobel
 
 ### [2.6 Hierarchy and Tree Modeling](#table-of-contents)
 
+1. [New Hyperbolic Entailment Cones Beyond the Capacity–Feasibility Trade-off](https://openreview.net/forum?id=ebqRLiKG4l), ICLR 2027 \
+*Makoto Misaizu, Koshi Watanabe, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
+
 1. [HyperTree: Scalable Unsupervised Hierarchy Discovery in Hyperbolic Space](https://neurips.cc/virtual/2026/poster/150924), NeurIPS 2026 \
 *Thomas Lang, Kevin Sidak, Anna Beer, Sebastian Tschiatschek, Yllka Velaj, Claudia Plant*
 
@@ -375,6 +388,9 @@ Guangjie Zeng, Hao Peng, Angsheng Li, Li Sun, Chunyang Liu, Shengze Li, Yicheng 
 ### [2.7 Mixed-Curvature and Alternative Geometries](#table-of-contents)
 
 **Mixed-curvature and product spaces**
+1. [𝕊𝕃(n) Representation Learning: An Intrinsic Mixed-Curvature Space with Higher Curvature Capacities and Deeper Order-Aware Composition](https://openreview.net/forum?id=BiZ19ar6es), ICLR 2027 \
+*Xingrun Li, Yusuke Mukuta, Xin Yang, Yinyu Ye, Tatsuya Harada*
+
 1. [ECHO: Euclidean-Hyperbolic Correlational Network for Cross-Scale Multi-View Learning](https://doi.org/10.1145/3767308.3836477), ACM MM 2026 \
 *Wendi Zhao, Shide Du, Zhiyong Xu, Yilin Wu, Weihong Lin, Yiqing Shi, Shiping Wang*
 
@@ -424,6 +440,9 @@ Chengao Liu, Yuan Li, Yingze Wang, Jianbin Jiao
    Puoya Tabaghi, Chao Pan, Eli Chien, Jianhao Peng, Olgica Milenkovic
 
 **Semi-Riemannian and pseudo-Riemannian models**
+1. [Pseudo-Hyperbolic Neural Networks](https://openreview.net/forum?id=GPLFJxsOgP), ICLR 2027 \
+*Rui Wang, Mingzhe Yang, Zihao Bi, Xiaojun Wu, Josef Kittler, Nicu Sebe, Ziheng Chen*
+
 1. [Learning Pseudo-Riemannian Manifolds for Heterophilic Graphs via Graph Signature](https://neurips.cc/virtual/2026/poster/149305), NeurIPS 2026 \
 *Yun Young Choi, Asung Kil, Sun Woo Park, Minho Lee, Seokhwan Kim*
 
@@ -443,6 +462,9 @@ Ye Qin, Jingchao Wang, Yang Shi, Haiying Huang, Junxu Li, Weijian Liu, Tinghui C
    Marc T. Law, Jos Stam
 
 ### [2.8 Hyperbolic Generative Models](#table-of-contents)
+
+1. [Generative Modeling of Hypergraphs using Latent Hyperbolic Geometry](https://openreview.net/forum?id=9ecDs4ITk2), ICLR 2027 \
+*Qinyan Liu, Shihao Wu, Gongjun Xu, Ji Zhu*
 
 1. [Mixed-Curvature Geometric Latent Diffusion Model for Graph Generation](https://neurips.cc/virtual/2026/poster/149462), NeurIPS 2026 \
 *Minxue Qi, Xian Yang, Liang Bai*
@@ -517,6 +539,9 @@ Leping Si, Meimei Yang, Hui Xue, Shipeng Zhu, Pengfei Fang
 
 ### [2.10 Hyperbolic Operations and Representation Utilities](#table-of-contents)
 
+1. [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://openreview.net/forum?id=ijKTLDpoKI), ICLR 2027 \
+*Jiahong Liu, Wenhao Yu, Yifan Li, Yanyu Chen, Rex Ying, Menglin Yang, Irwin King*
+
 1. [Manifold Embedding: A Point-to-Hyperplane Approach](https://aclanthology.org/2026.emnlp-main.1532/), EMNLP 2026 \
 *Xianglong Shi, Yunhan Jiang, Nicu Sebe, Ziheng Chen*
 
@@ -563,6 +588,12 @@ Ines Chami\*, Albert Gu\*, Dat Nguyen, Christopher Ré*
 Martin Skrodzki, Hunter van Geffen, Nicolas F. Chaves-de-Plaza, Thomas Höllt, Elmar Eisemann, Klaus Hildebrandt
 
 ### [2.11 LLMs and Foundation Models](#table-of-contents)
+
+1. [HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models](https://openreview.net/forum?id=49G8coxaba), ICLR 2027 \
+*Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma*
+
+1. [TheraWorld: A Medical World Model in Hyperbolic Space for Treatment-Driven Disease Trajectory Simulation](https://openreview.net/forum?id=zleftuH21d), ICLR 2027 \
+*Junkai Li, Tianyi Zhu, Alexandre Gauthe, Yunghwei Lai, Xinyan Du, Yuchen Qiao, Weizhi Ma, Yang Liu*
 
 1. [SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance](https://neurips.cc/virtual/2026/poster/151519), NeurIPS 2026 \
 *Xinyue Zeng, Jiawei zhang, Yujun Yan, Dawei Zhou*
@@ -698,6 +729,9 @@ Nurendra Choudhary, Nikhil Rao, Sumeet Katariya, Karthik Subbian, Chandan K. Red
 ### [3.2 Computer Vision, Graphics, and Robotics](#table-of-contents)
 
 **Visual Recognition and Structured Perception**
+1. [LocaLeJEPA: Maximum Entropy Representations under Geometric Priors](https://openreview.net/forum?id=X4kZhguynv), ICLR 2027 \
+*Kartik Tandon, Alessio Borgi, Pavel Snopov, Inés García-Redondo, Davide D'Ascenzo, Sebastiano Cultrera di Montesano, Fabrizio Silvestri, Pietro Liò, Francesca Dominici, Randall Balestriero, Claudio Battiloro*
+
 1. [Attend to Anything: Foundation Model for Unified Human Attention Modeling](https://proceedings.mlr.press/v306/zhao26bc.html), ICML 2026 \
 *Wenzhuo Zhao, Ronghao Xian, Keren Fu, Qijun Zhao*
 
@@ -1528,3 +1562,8 @@ Oluwaseyi Feyisetan, Tom Diethe, Thomas Drake
 
 1. [Hyperbolic Multi-Criteria Rating Recommendation](https://sigir2025.dei.unipd.it/accepted-papers.html), SIGIR 2025 \
 *Zhihao Guo, Ting Han, Peng Song, Chenjiao Feng, Kaixuan Yao, Jiye Liang*
+
+### [4.9 Reinforcement Learning](#table-of-contents)
+
+1. [Hyperbolic Inverse Reinforcement Learning](https://openreview.net/forum?id=V7TOJEo6ZT), ICLR 2027 \
+*Iulia Rusu, Anoop Praturu, Sergei Gepshtein, Tatyana Sharpee*

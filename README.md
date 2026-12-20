@@ -9,7 +9,7 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## Table of Contents
 
-[Latest Update](#latest-update) | [Papers by Conference](#papers-by-conference): [2026](#2026) · [2025](#2025) · [2024](#2024) | [Citation](#citation)
+[Latest Update](#latest-update) | [Papers by Conference](#papers-by-conference): [2027](#2027) · [2026](#2026) · [2025](#2025) · [2024](#2024) | [Citation](#citation)
 
 <table>
 <tr><td colspan="2"><a href="papers.md#1-surveys-books-tools-tutorials" style="color:#B22222">1. Surveys, Books, Tools, Tutorials</a></td></tr>
@@ -80,6 +80,10 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
     <td>&ensp;<a href="papers.md#47-environmental-monitoring">4.7 Environmental Monitoring</a></td>
     <td>&ensp;<a href="papers.md#48-multi-criteria-learning">4.8 Multi-Criteria Learning</a></td>
 </tr>
+<tr>
+    <td>&ensp;<a href="papers.md#49-reinforcement-learning">4.9 Reinforcement Learning</a></td>
+    <td></td>
+</tr>
 </table>
 
 **Hyperbolic Slack Group**
@@ -88,8 +92,9 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## [Latest Update](#table-of-contents)
 
+- December 20, 2026: add [11 ICLR 2027 papers](#iclr-2027) 🔥
 - December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
-- November 30, 2026: add LoG 2026 paper 🔥
+- November 30, 2026: add LoG 2026 paper
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
 - November 1, 2026: add UAI 2026, ICML 2026 papers
@@ -117,6 +122,43 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 - Sept 8, 2024 : add ICML 2024, KDD 2024, WWW 2024, SIGIR 2024, ICDE 2024, CVPR 2024 papers
 
 ## Papers by Conference
+
+### 2027
+
+#### ICLR 2027
+
+1. [Generative Modeling of Hypergraphs using Latent Hyperbolic Geometry](https://openreview.net/forum?id=9ecDs4ITk2), ICLR 2027 \
+*Qinyan Liu, Shihao Wu, Gongjun Xu, Ji Zhu*
+
+1. [Hyperbolic Inverse Reinforcement Learning](https://openreview.net/forum?id=V7TOJEo6ZT), ICLR 2027 \
+*Iulia Rusu, Anoop Praturu, Sergei Gepshtein, Tatyana Sharpee*
+
+1. [Hyperbolic Manifold Constrained Tabular Neural Network](https://openreview.net/forum?id=rOdAP1POZz), ICLR 2027 \
+*Tian Li, Huizhi Liang, Lucy Robinson, Varun Ojha*
+
+1. [Hyperbolic Time Series Forecasting with Learnable Decomposition and Manifold Dynamics](https://openreview.net/forum?id=4SNnvv6LxP), ICLR 2027 \
+*Sarang Rajendra Patil, Vishal Fenn, Mengjia Xu*
+
+1. [HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models](https://openreview.net/forum?id=49G8coxaba), ICLR 2027 \
+*Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma*
+
+1. [LocaLeJEPA: Maximum Entropy Representations under Geometric Priors](https://openreview.net/forum?id=X4kZhguynv), ICLR 2027 \
+*Kartik Tandon, Alessio Borgi, Pavel Snopov, Inés García-Redondo, Davide D'Ascenzo, Sebastiano Cultrera di Montesano, Fabrizio Silvestri, Pietro Liò, Francesca Dominici, Randall Balestriero, Claudio Battiloro*
+
+1. [New Hyperbolic Entailment Cones Beyond the Capacity–Feasibility Trade-off](https://openreview.net/forum?id=ebqRLiKG4l), ICLR 2027 \
+*Makoto Misaizu, Koshi Watanabe, Keisuke Maeda, Takahiro Ogawa, Miki Haseyama*
+
+1. [Pseudo-Hyperbolic Neural Networks](https://openreview.net/forum?id=GPLFJxsOgP), ICLR 2027 \
+*Rui Wang, Mingzhe Yang, Zihao Bi, Xiaojun Wu, Josef Kittler, Nicu Sebe, Ziheng Chen*
+
+1. [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://openreview.net/forum?id=ijKTLDpoKI), ICLR 2027 \
+*Jiahong Liu, Wenhao Yu, Yifan Li, Yanyu Chen, Rex Ying, Menglin Yang, Irwin King*
+
+1. [𝕊𝕃(n) Representation Learning: An Intrinsic Mixed-Curvature Space with Higher Curvature Capacities and Deeper Order-Aware Composition](https://openreview.net/forum?id=BiZ19ar6es), ICLR 2027 \
+*Xingrun Li, Yusuke Mukuta, Xin Yang, Yinyu Ye, Tatsuya Harada*
+
+1. [TheraWorld: A Medical World Model in Hyperbolic Space for Treatment-Driven Disease Trajectory Simulation](https://openreview.net/forum?id=zleftuH21d), ICLR 2027 \
+*Junkai Li, Tianyi Zhu, Alexandre Gauthe, Yunghwei Lai, Xinyan Du, Yuchen Qiao, Weizhi Ma, Yang Liu*
 
 ### 2026
 
