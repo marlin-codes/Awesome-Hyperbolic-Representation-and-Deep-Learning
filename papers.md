@@ -1330,6 +1330,9 @@ Jens Van Nooten, Walter Daelemans
 
 ### [4.2 Metric Learning, Retrieval, and Clustering](#table-of-contents)
 
+1. [Topology-Guided Lorentz Tangent-Kernel Subspace Clustering](https://doi.org/10.1109/ICFTIC72439.2026.11830107), ICFTIC 2026 \
+*Chengmao Wu, Yiguo Liu*
+
 1. [Dynamic Margin CLAP: Adaptive Positive-Pair Margins for Audio-Text Retrieval](https://doi.org/10.1145/3767308.3834970), ACM MM 2026 \
 *Haoran Liang, Fengshan Liu, Selene Zhu, Yueling Yang, Xuanting Li*
 
@@ -1437,6 +1440,9 @@ Jiahong Liu, Ming Shen, Xiaohao Liu, ZHITAO YING, Menglin Yang, Tat-Seng Chua, I
 Zhi Gao, Yuwei Wu, Mehrtash Harandi, Yunde Jia
 
 ### [4.4 Few-Shot and Low-Data Learning](#table-of-contents)
+
+1. [Few-Shot Classification of C. elegans Developmental Stages via Explainable Hierarchical Hyperbolic Graph Embeddings](https://doi.org/10.1109/EMBC60369.2026.11837035), EMBC 2026 \
+*Nazish Khalid, Logan Elliott, Tayo Obafemi-Ajayi, Donald Wunsch II, Andrea Scharf*
 
 1. [H$^2$AL: Hyperbolic Hierarchy-aware Aggregative Learning for Registration-based Few-shot Medical Image Segmentation](https://doi.org/10.1145/3767308.3834907), ACM MM 2026 \
 *Jia Wang, Jiaming Cai, Zunying Hu, Zhanjie Wu, Jinyuan Liu, Hua Cheng, Yun Peng, Xin Fan*

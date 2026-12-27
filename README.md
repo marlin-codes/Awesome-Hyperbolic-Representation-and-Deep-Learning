@@ -92,8 +92,9 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## [Latest Update](#table-of-contents)
 
+- December 27, 2026: add [ICFTIC 2026](#icftic-2026) and [EMBC 2026](#embc-2026) papers 🔥
 - December 20, 2026: add [11 ICLR 2027 papers](#iclr-2027) 🔥
-- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year 🔥
+- December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year
 - November 30, 2026: add LoG 2026 paper
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
 - November 8, 2026: add NeurIPS 2026 papers
@@ -253,6 +254,11 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Hyper$^2$: Unleashing Hyperbolic Geometry's Full Potential via Dual-Space Consistency](https://arxiv.org/abs/2608.22238), BMVC 2026 \
 *Guantian Zheng, Haiyang Xu, Tianyu Gao*
 
+#### ICFTIC 2026
+
+1. [Topology-Guided Lorentz Tangent-Kernel Subspace Clustering](https://doi.org/10.1109/ICFTIC72439.2026.11830107), ICFTIC 2026 \
+*Chengmao Wu, Yiguo Liu*
+
 #### LoG 2026
 
 1. [Hyperbolic Graph Embedders for Link Prediction and Topology Reconstruction](https://arxiv.org/abs/2608.07029), LoG 2026 \
@@ -392,6 +398,11 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 1. [Generalizing Graph Foundation Models via Hyperbolic Retrieval-Augmented Generation](https://dl.acm.org/doi/10.1145/3770855.3817750), KDD 2026 \
 *Yifan Jin, Qirui Ji, Bin Qin, Jiangmeng Li, Lixiang Liu, Fuchun Sun, Changwen Zheng*
+
+#### EMBC 2026
+
+1. [Few-Shot Classification of C. elegans Developmental Stages via Explainable Hierarchical Hyperbolic Graph Embeddings](https://doi.org/10.1109/EMBC60369.2026.11837035), EMBC 2026 \
+*Nazish Khalid, Logan Elliott, Tayo Obafemi-Ajayi, Donald Wunsch II, Andrea Scharf*
 
 #### SIGIR 2026
 
