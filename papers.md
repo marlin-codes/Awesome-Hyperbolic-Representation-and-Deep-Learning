@@ -589,6 +589,9 @@ Martin Skrodzki, Hunter van Geffen, Nicolas F. Chaves-de-Plaza, Thomas Höllt, E
 
 ### [2.11 LLMs and Foundation Models](#table-of-contents)
 
+1. [Lorentz Busemann Language Models for Efficient Hyperbolic Language Modeling](https://openreview.net/forum?id=mEClfxTXs7), ICLR 2027 \
+*Zihao Liu, Menglin Yang*
+
 1. [HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models](https://openreview.net/forum?id=49G8coxaba), ICLR 2027 \
 *Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma*
 

@@ -92,8 +92,9 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 ## [Latest Update](#table-of-contents)
 
+- December 28, 2026: add [Lorentz Busemann Language Models](#iclr-2027) (ICLR 2027) 🔥
 - December 27, 2026: add [ICFTIC 2026](#icftic-2026) and [EMBC 2026](#embc-2026) papers 🔥
-- December 20, 2026: add [11 ICLR 2027 papers](#iclr-2027) 🔥
+- December 20, 2026: add [11 ICLR 2027 papers](#iclr-2027)
 - December 13, 2026: add [Riemannian Large Language Modeling](#emnlp-findings-2026) (Findings of EMNLP 2026) and [LLM Orchestration with Geometry-Aware Memory](#icbdml-2026) (ICBDML 2026), correct paper metadata and links, add five missing topic entries, and organize conferences by year
 - November 30, 2026: add LoG 2026 paper
 - November 22, 2026: add BMVC 2026 paper and update NeurIPS 2026 metadata
@@ -128,6 +129,12 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 #### ICLR 2027
 
+1. [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://openreview.net/forum?id=ijKTLDpoKI), ICLR 2027 \
+*Jiahong Liu, Wenhao Yu, Yifan Li, Yanyu Chen, Rex Ying, Menglin Yang, Irwin King*
+
+1. [Lorentz Busemann Language Models for Efficient Hyperbolic Language Modeling](https://openreview.net/forum?id=mEClfxTXs7), ICLR 2027 \
+*Zihao Liu, Menglin Yang*
+
 1. [Generative Modeling of Hypergraphs using Latent Hyperbolic Geometry](https://openreview.net/forum?id=9ecDs4ITk2), ICLR 2027 \
 *Qinyan Liu, Shihao Wu, Gongjun Xu, Ji Zhu*
 
@@ -152,9 +159,6 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 1. [Pseudo-Hyperbolic Neural Networks](https://openreview.net/forum?id=GPLFJxsOgP), ICLR 2027 \
 *Rui Wang, Mingzhe Yang, Zihao Bi, Xiaojun Wu, Josef Kittler, Nicu Sebe, Ziheng Chen*
 
-1. [RAP: Radial-Angular Random Projection for Hyperbolic Representations](https://openreview.net/forum?id=ijKTLDpoKI), ICLR 2027 \
-*Jiahong Liu, Wenhao Yu, Yifan Li, Yanyu Chen, Rex Ying, Menglin Yang, Irwin King*
-
 1. [𝕊𝕃(n) Representation Learning: An Intrinsic Mixed-Curvature Space with Higher Curvature Capacities and Deeper Order-Aware Composition](https://openreview.net/forum?id=BiZ19ar6es), ICLR 2027 \
 *Xingrun Li, Yusuke Mukuta, Xin Yang, Yinyu Ye, Tatsuya Harada*
 
@@ -164,6 +168,12 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 ### 2026
 
 #### NeurIPS 2026
+
+1. [GeoPMR: Preserving Relational and Hierarchical Geometry in Multimodal Molecular Representation Learning](https://neurips.cc/virtual/2026/poster/152380), NeurIPS 2026 \
+*Lusheng Li, Menglin Yang*
+
+1. [Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling](https://neurips.cc/virtual/2026/poster/148771), NeurIPS 2026 \
+*Jinrui Lin, Menglin Yang, Rex Ying*
 
 1. [Concorde: Geometry-Aware Link Prediction via Decoupled Energy Minimization](https://neurips.cc/virtual/2026/poster/150148), NeurIPS 2026 \
 *Ege Demirci, Ambuj K Singh*
@@ -176,9 +186,6 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 1. [ECHO: Continuous Hierarchical Memory for Vision-Language-Action Models](https://neurips.cc/virtual/2026/poster/149577), NeurIPS 2026 \
 *Yanbin Hu, Jin Cui, Jiayi Lu, Ruixuan Yang, Jun Ye, Boran Zhao, Xingyu Chen, Xuguang Lan, Pengju Ren*
-
-1. [GeoPMR: Preserving Relational and Hierarchical Geometry in Multimodal Molecular Representation Learning](https://neurips.cc/virtual/2026/poster/152380), NeurIPS 2026 \
-*Lusheng Li, Menglin Yang*
 
 1. [Hierarchical Graph Alignment for Cross-Modal 3D Scene Grounding](https://neurips.cc/virtual/2026/poster/154207), NeurIPS 2026 \
 *Tianyi Shang, Zhenyu Li*
@@ -218,9 +225,6 @@ Recently, hyperbolic spaces have emerged as a promising alternative for processi
 
 1. [Hyperbolic Graph Neural Networks Under the Microscope: The Role of Geometry–Task Alignment](https://neurips.cc/virtual/2026/poster/150947), NeurIPS 2026 \
 *Dionisia Naddeo, Jonas Linkerhägner, Nicola Toschi, Geri Skenderi, Veronica Lachi*
-
-1. [Hyperbolic Language Models: From Zipf to Compute-Optimal Scaling](https://neurips.cc/virtual/2026/poster/148771), NeurIPS 2026 \
-*Jinrui Lin, Menglin Yang, Rex Ying*
 
 1. [HyperTree: Scalable Unsupervised Hierarchy Discovery in Hyperbolic Space](https://neurips.cc/virtual/2026/poster/150924), NeurIPS 2026 \
 *Thomas Lang, Kevin Sidak, Anna Beer, Sebastian Tschiatschek, Yllka Velaj, Claudia Plant*
